@@ -1,0 +1,6002 @@
+[
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784128,
+    "eventType": "LOCATION",
+    "lat": 40.712776,
+    "lng": -74.005974,
+    "speed": 31.51,
+    "fuel": 100.0,
+    "odometer": 1000.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784158,
+    "eventType": "LOCATION",
+    "lat": 40.712976,
+    "lng": -74.005724,
+    "speed": 42.29,
+    "fuel": 99.99,
+    "odometer": 1000.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784188,
+    "eventType": "LOCATION",
+    "lat": 40.713176,
+    "lng": -74.005474,
+    "speed": 49.62,
+    "fuel": 99.98,
+    "odometer": 1000.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784218,
+    "eventType": "LOCATION",
+    "lat": 40.713376,
+    "lng": -74.005224,
+    "speed": 49.54,
+    "fuel": 99.97,
+    "odometer": 1000.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784248,
+    "eventType": "LOCATION",
+    "lat": 40.713576,
+    "lng": -74.004974,
+    "speed": 54.0,
+    "fuel": 99.96,
+    "odometer": 1000.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784278,
+    "eventType": "LOCATION",
+    "lat": 40.713776,
+    "lng": -74.004724,
+    "speed": 48.6,
+    "fuel": 99.95,
+    "odometer": 1001.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784308,
+    "eventType": "LOCATION",
+    "lat": 40.713976,
+    "lng": -74.004474,
+    "speed": 51.65,
+    "fuel": 99.94,
+    "odometer": 1001.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784338,
+    "eventType": "LOCATION",
+    "lat": 40.714176,
+    "lng": -74.004224,
+    "speed": 50.07,
+    "fuel": 99.93,
+    "odometer": 1001.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784368,
+    "eventType": "LOCATION",
+    "lat": 40.714376,
+    "lng": -74.003974,
+    "speed": 36.14,
+    "fuel": 99.92,
+    "odometer": 1001.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784398,
+    "eventType": "LOCATION",
+    "lat": 40.714576,
+    "lng": -74.003724,
+    "speed": 48.79,
+    "fuel": 99.91,
+    "odometer": 1001.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784428,
+    "eventType": "LOCATION",
+    "lat": 40.714776,
+    "lng": -74.003474,
+    "speed": 54.67,
+    "fuel": 99.9,
+    "odometer": 1002.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784458,
+    "eventType": "LOCATION",
+    "lat": 40.714976,
+    "lng": -74.003224,
+    "speed": 45.7,
+    "fuel": 99.89,
+    "odometer": 1002.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784488,
+    "eventType": "LOCATION",
+    "lat": 40.715176,
+    "lng": -74.002974,
+    "speed": 46.53,
+    "fuel": 99.88,
+    "odometer": 1002.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784518,
+    "eventType": "LOCATION",
+    "lat": 40.715376,
+    "lng": -74.002724,
+    "speed": 42.18,
+    "fuel": 99.87,
+    "odometer": 1002.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784548,
+    "eventType": "LOCATION",
+    "lat": 40.715576,
+    "lng": -74.002474,
+    "speed": 43.59,
+    "fuel": 99.86,
+    "odometer": 1002.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784578,
+    "eventType": "LOCATION",
+    "lat": 40.715776,
+    "lng": -74.002224,
+    "speed": 50.54,
+    "fuel": 99.85,
+    "odometer": 1003.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784608,
+    "eventType": "LOCATION",
+    "lat": 40.715976,
+    "lng": -74.001974,
+    "speed": 26.96,
+    "fuel": 99.84,
+    "odometer": 1003.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784638,
+    "eventType": "LOCATION",
+    "lat": 40.716176,
+    "lng": -74.001724,
+    "speed": 45.39,
+    "fuel": 99.83,
+    "odometer": 1003.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784668,
+    "eventType": "LOCATION",
+    "lat": 40.716376,
+    "lng": -74.001474,
+    "speed": 32.68,
+    "fuel": 99.82,
+    "odometer": 1003.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784698,
+    "eventType": "LOCATION",
+    "lat": 40.716576,
+    "lng": -74.001224,
+    "speed": 32.41,
+    "fuel": 99.81,
+    "odometer": 1003.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784728,
+    "eventType": "LOCATION",
+    "lat": 40.716776,
+    "lng": -74.000974,
+    "speed": 36.1,
+    "fuel": 99.8,
+    "odometer": 1004.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784758,
+    "eventType": "LOCATION",
+    "lat": 40.716976,
+    "lng": -74.000724,
+    "speed": 48.28,
+    "fuel": 99.79,
+    "odometer": 1004.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784788,
+    "eventType": "LOCATION",
+    "lat": 40.717176,
+    "lng": -74.000474,
+    "speed": 38.09,
+    "fuel": 99.78,
+    "odometer": 1004.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784818,
+    "eventType": "LOCATION",
+    "lat": 40.717376,
+    "lng": -74.000224,
+    "speed": 39.19,
+    "fuel": 99.77,
+    "odometer": 1004.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784848,
+    "eventType": "LOCATION",
+    "lat": 40.717576,
+    "lng": -73.999974,
+    "speed": 26.01,
+    "fuel": 99.76,
+    "odometer": 1004.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784878,
+    "eventType": "LOCATION",
+    "lat": 40.717776,
+    "lng": -73.999724,
+    "speed": 40.98,
+    "fuel": 99.75,
+    "odometer": 1005.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784908,
+    "eventType": "LOCATION",
+    "lat": 40.717976,
+    "lng": -73.999474,
+    "speed": 32.56,
+    "fuel": 99.74,
+    "odometer": 1005.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784938,
+    "eventType": "LOCATION",
+    "lat": 40.718176,
+    "lng": -73.999224,
+    "speed": 51.15,
+    "fuel": 99.73,
+    "odometer": 1005.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784968,
+    "eventType": "LOCATION",
+    "lat": 40.718376,
+    "lng": -73.998974,
+    "speed": 48.23,
+    "fuel": 99.72,
+    "odometer": 1005.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762784998,
+    "eventType": "LOCATION",
+    "lat": 40.718576,
+    "lng": -73.998724,
+    "speed": 53.0,
+    "fuel": 99.71,
+    "odometer": 1005.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785028,
+    "eventType": "LOCATION",
+    "lat": 40.718776,
+    "lng": -73.998474,
+    "speed": 38.87,
+    "fuel": 99.7,
+    "odometer": 1006.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785058,
+    "eventType": "LOCATION",
+    "lat": 40.718976,
+    "lng": -73.998224,
+    "speed": 43.25,
+    "fuel": 99.69,
+    "odometer": 1006.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785088,
+    "eventType": "LOCATION",
+    "lat": 40.719176,
+    "lng": -73.997974,
+    "speed": 26.42,
+    "fuel": 99.68,
+    "odometer": 1006.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785118,
+    "eventType": "LOCATION",
+    "lat": 40.719376,
+    "lng": -73.997724,
+    "speed": 41.57,
+    "fuel": 99.67,
+    "odometer": 1006.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785148,
+    "eventType": "LOCATION",
+    "lat": 40.719576,
+    "lng": -73.997474,
+    "speed": 53.79,
+    "fuel": 99.66,
+    "odometer": 1006.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785178,
+    "eventType": "LOCATION",
+    "lat": 40.719776,
+    "lng": -73.997224,
+    "speed": 39.1,
+    "fuel": 99.65,
+    "odometer": 1007.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785208,
+    "eventType": "LOCATION",
+    "lat": 40.719976,
+    "lng": -73.996974,
+    "speed": 28.98,
+    "fuel": 99.64,
+    "odometer": 1007.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785238,
+    "eventType": "LOCATION",
+    "lat": 40.720176,
+    "lng": -73.996724,
+    "speed": 31.07,
+    "fuel": 99.63,
+    "odometer": 1007.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785268,
+    "eventType": "LOCATION",
+    "lat": 40.720376,
+    "lng": -73.996474,
+    "speed": 52.75,
+    "fuel": 99.62,
+    "odometer": 1007.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785298,
+    "eventType": "LOCATION",
+    "lat": 40.720576,
+    "lng": -73.996224,
+    "speed": 34.55,
+    "fuel": 99.61,
+    "odometer": 1007.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785328,
+    "eventType": "LOCATION",
+    "lat": 40.720776,
+    "lng": -73.995974,
+    "speed": 31.5,
+    "fuel": 99.6,
+    "odometer": 1008.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785358,
+    "eventType": "LOCATION",
+    "lat": 40.720976,
+    "lng": -73.995724,
+    "speed": 28.6,
+    "fuel": 99.59,
+    "odometer": 1008.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785388,
+    "eventType": "LOCATION",
+    "lat": 40.721176,
+    "lng": -73.995474,
+    "speed": 40.39,
+    "fuel": 99.58,
+    "odometer": 1008.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785418,
+    "eventType": "LOCATION",
+    "lat": 40.721376,
+    "lng": -73.995224,
+    "speed": 50.55,
+    "fuel": 99.57,
+    "odometer": 1008.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785448,
+    "eventType": "LOCATION",
+    "lat": 40.721576,
+    "lng": -73.994974,
+    "speed": 39.41,
+    "fuel": 99.56,
+    "odometer": 1008.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785478,
+    "eventType": "LOCATION",
+    "lat": 40.721776,
+    "lng": -73.994724,
+    "speed": 46.68,
+    "fuel": 99.55,
+    "odometer": 1009.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785508,
+    "eventType": "LOCATION",
+    "lat": 40.721976,
+    "lng": -73.994474,
+    "speed": 43.74,
+    "fuel": 99.54,
+    "odometer": 1009.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785538,
+    "eventType": "LOCATION",
+    "lat": 40.722176,
+    "lng": -73.994224,
+    "speed": 50.13,
+    "fuel": 99.53,
+    "odometer": 1009.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785568,
+    "eventType": "LOCATION",
+    "lat": 40.722376,
+    "lng": -73.993974,
+    "speed": 41.12,
+    "fuel": 99.52,
+    "odometer": 1009.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785598,
+    "eventType": "LOCATION",
+    "lat": 40.722576,
+    "lng": -73.993724,
+    "speed": 47.02,
+    "fuel": 99.51,
+    "odometer": 1009.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785628,
+    "eventType": "LOCATION",
+    "lat": 40.722776,
+    "lng": -73.993474,
+    "speed": 34.21,
+    "fuel": 99.5,
+    "odometer": 1010.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785658,
+    "eventType": "LOCATION",
+    "lat": 40.722976,
+    "lng": -73.993224,
+    "speed": 39.36,
+    "fuel": 99.49,
+    "odometer": 1010.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785688,
+    "eventType": "LOCATION",
+    "lat": 40.723176,
+    "lng": -73.992974,
+    "speed": 47.67,
+    "fuel": 99.48,
+    "odometer": 1010.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785718,
+    "eventType": "LOCATION",
+    "lat": 40.723376,
+    "lng": -73.992724,
+    "speed": 49.12,
+    "fuel": 99.47,
+    "odometer": 1010.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785748,
+    "eventType": "LOCATION",
+    "lat": 40.723576,
+    "lng": -73.992474,
+    "speed": 37.77,
+    "fuel": 99.46,
+    "odometer": 1010.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785778,
+    "eventType": "LOCATION",
+    "lat": 40.723776,
+    "lng": -73.992224,
+    "speed": 40.41,
+    "fuel": 99.45,
+    "odometer": 1011.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785808,
+    "eventType": "LOCATION",
+    "lat": 40.723976,
+    "lng": -73.991974,
+    "speed": 41.26,
+    "fuel": 99.44,
+    "odometer": 1011.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785838,
+    "eventType": "LOCATION",
+    "lat": 40.724176,
+    "lng": -73.991724,
+    "speed": 45.66,
+    "fuel": 99.43,
+    "odometer": 1011.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785868,
+    "eventType": "LOCATION",
+    "lat": 40.724376,
+    "lng": -73.991474,
+    "speed": 46.78,
+    "fuel": 99.42,
+    "odometer": 1011.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785898,
+    "eventType": "LOCATION",
+    "lat": 40.724576,
+    "lng": -73.991224,
+    "speed": 48.24,
+    "fuel": 99.41,
+    "odometer": 1011.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785928,
+    "eventType": "LOCATION",
+    "lat": 40.724776,
+    "lng": -73.990974,
+    "speed": 38.11,
+    "fuel": 99.4,
+    "odometer": 1012.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785958,
+    "eventType": "LOCATION",
+    "lat": 40.724976,
+    "lng": -73.990724,
+    "speed": 27.8,
+    "fuel": 99.39,
+    "odometer": 1012.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762785988,
+    "eventType": "LOCATION",
+    "lat": 40.725176,
+    "lng": -73.990474,
+    "speed": 26.83,
+    "fuel": 99.38,
+    "odometer": 1012.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786018,
+    "eventType": "LOCATION",
+    "lat": 40.725376,
+    "lng": -73.990224,
+    "speed": 32.37,
+    "fuel": 99.37,
+    "odometer": 1012.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786048,
+    "eventType": "LOCATION",
+    "lat": 40.725576,
+    "lng": -73.989974,
+    "speed": 25.86,
+    "fuel": 99.36,
+    "odometer": 1012.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786078,
+    "eventType": "LOCATION",
+    "lat": 40.725776,
+    "lng": -73.989724,
+    "speed": 44.23,
+    "fuel": 99.35,
+    "odometer": 1013.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786108,
+    "eventType": "LOCATION",
+    "lat": 40.725976,
+    "lng": -73.989474,
+    "speed": 32.91,
+    "fuel": 99.34,
+    "odometer": 1013.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786138,
+    "eventType": "LOCATION",
+    "lat": 40.726176,
+    "lng": -73.989224,
+    "speed": 52.61,
+    "fuel": 99.33,
+    "odometer": 1013.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786168,
+    "eventType": "LOCATION",
+    "lat": 40.726376,
+    "lng": -73.988974,
+    "speed": 28.43,
+    "fuel": 99.32,
+    "odometer": 1013.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786198,
+    "eventType": "LOCATION",
+    "lat": 40.726576,
+    "lng": -73.988724,
+    "speed": 38.32,
+    "fuel": 99.31,
+    "odometer": 1013.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786228,
+    "eventType": "LOCATION",
+    "lat": 40.726776,
+    "lng": -73.988474,
+    "speed": 26.56,
+    "fuel": 99.3,
+    "odometer": 1014.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786258,
+    "eventType": "LOCATION",
+    "lat": 40.726976,
+    "lng": -73.988224,
+    "speed": 26.15,
+    "fuel": 99.29,
+    "odometer": 1014.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786288,
+    "eventType": "LOCATION",
+    "lat": 40.727176,
+    "lng": -73.987974,
+    "speed": 54.06,
+    "fuel": 99.28,
+    "odometer": 1014.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786318,
+    "eventType": "LOCATION",
+    "lat": 40.727376,
+    "lng": -73.987724,
+    "speed": 30.05,
+    "fuel": 99.27,
+    "odometer": 1014.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786348,
+    "eventType": "LOCATION",
+    "lat": 40.727576,
+    "lng": -73.987474,
+    "speed": 51.87,
+    "fuel": 99.26,
+    "odometer": 1014.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786378,
+    "eventType": "LOCATION",
+    "lat": 40.727776,
+    "lng": -73.987224,
+    "speed": 53.81,
+    "fuel": 99.25,
+    "odometer": 1015.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786408,
+    "eventType": "LOCATION",
+    "lat": 40.727976,
+    "lng": -73.986974,
+    "speed": 26.68,
+    "fuel": 99.24,
+    "odometer": 1015.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786438,
+    "eventType": "LOCATION",
+    "lat": 40.728176,
+    "lng": -73.986724,
+    "speed": 48.47,
+    "fuel": 99.23,
+    "odometer": 1015.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786468,
+    "eventType": "LOCATION",
+    "lat": 40.728376,
+    "lng": -73.986474,
+    "speed": 38.06,
+    "fuel": 99.22,
+    "odometer": 1015.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786498,
+    "eventType": "LOCATION",
+    "lat": 40.728576,
+    "lng": -73.986224,
+    "speed": 28.11,
+    "fuel": 99.21,
+    "odometer": 1015.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786528,
+    "eventType": "LOCATION",
+    "lat": 40.728776,
+    "lng": -73.985974,
+    "speed": 28.84,
+    "fuel": 99.2,
+    "odometer": 1016.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786558,
+    "eventType": "LOCATION",
+    "lat": 40.728976,
+    "lng": -73.985724,
+    "speed": 43.94,
+    "fuel": 99.19,
+    "odometer": 1016.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786588,
+    "eventType": "LOCATION",
+    "lat": 40.729176,
+    "lng": -73.985474,
+    "speed": 29.32,
+    "fuel": 99.18,
+    "odometer": 1016.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786618,
+    "eventType": "LOCATION",
+    "lat": 40.729376,
+    "lng": -73.985224,
+    "speed": 52.83,
+    "fuel": 99.17,
+    "odometer": 1016.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786648,
+    "eventType": "LOCATION",
+    "lat": 40.729576,
+    "lng": -73.984974,
+    "speed": 33.95,
+    "fuel": 99.16,
+    "odometer": 1016.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786678,
+    "eventType": "LOCATION",
+    "lat": 40.729776,
+    "lng": -73.984724,
+    "speed": 31.18,
+    "fuel": 99.15,
+    "odometer": 1017.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786708,
+    "eventType": "LOCATION",
+    "lat": 40.729976,
+    "lng": -73.984474,
+    "speed": 45.82,
+    "fuel": 99.14,
+    "odometer": 1017.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786738,
+    "eventType": "LOCATION",
+    "lat": 40.730176,
+    "lng": -73.984224,
+    "speed": 35.16,
+    "fuel": 99.13,
+    "odometer": 1017.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786768,
+    "eventType": "LOCATION",
+    "lat": 40.730376,
+    "lng": -73.983974,
+    "speed": 43.35,
+    "fuel": 99.12,
+    "odometer": 1017.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786798,
+    "eventType": "LOCATION",
+    "lat": 40.730576,
+    "lng": -73.983724,
+    "speed": 52.51,
+    "fuel": 99.11,
+    "odometer": 1017.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786828,
+    "eventType": "LOCATION",
+    "lat": 40.730776,
+    "lng": -73.983474,
+    "speed": 51.04,
+    "fuel": 99.1,
+    "odometer": 1018.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786858,
+    "eventType": "LOCATION",
+    "lat": 40.730976,
+    "lng": -73.983224,
+    "speed": 48.81,
+    "fuel": 99.09,
+    "odometer": 1018.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786888,
+    "eventType": "LOCATION",
+    "lat": 40.731176,
+    "lng": -73.982974,
+    "speed": 28.16,
+    "fuel": 99.08,
+    "odometer": 1018.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786918,
+    "eventType": "LOCATION",
+    "lat": 40.731376,
+    "lng": -73.982724,
+    "speed": 35.25,
+    "fuel": 99.07,
+    "odometer": 1018.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786948,
+    "eventType": "LOCATION",
+    "lat": 40.731576,
+    "lng": -73.982474,
+    "speed": 27.94,
+    "fuel": 99.06,
+    "odometer": 1018.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762786978,
+    "eventType": "LOCATION",
+    "lat": 40.731776,
+    "lng": -73.982224,
+    "speed": 36.76,
+    "fuel": 99.05,
+    "odometer": 1019.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787008,
+    "eventType": "LOCATION",
+    "lat": 40.731976,
+    "lng": -73.981974,
+    "speed": 49.32,
+    "fuel": 99.04,
+    "odometer": 1019.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787038,
+    "eventType": "LOCATION",
+    "lat": 40.732176,
+    "lng": -73.981724,
+    "speed": 38.79,
+    "fuel": 99.03,
+    "odometer": 1019.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787068,
+    "eventType": "LOCATION",
+    "lat": 40.732376,
+    "lng": -73.981474,
+    "speed": 42.17,
+    "fuel": 99.02,
+    "odometer": 1019.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787098,
+    "eventType": "LOCATION",
+    "lat": 40.732576,
+    "lng": -73.981224,
+    "speed": 34.31,
+    "fuel": 99.01,
+    "odometer": 1019.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787128,
+    "eventType": "LOCATION",
+    "lat": 40.732776,
+    "lng": -73.980974,
+    "speed": 37.6,
+    "fuel": 99.0,
+    "odometer": 1020.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787158,
+    "eventType": "LOCATION",
+    "lat": 40.732976,
+    "lng": -73.980724,
+    "speed": 40.46,
+    "fuel": 98.99,
+    "odometer": 1020.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787188,
+    "eventType": "LOCATION",
+    "lat": 40.733176,
+    "lng": -73.980474,
+    "speed": 45.09,
+    "fuel": 98.98,
+    "odometer": 1020.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787218,
+    "eventType": "LOCATION",
+    "lat": 40.733376,
+    "lng": -73.980224,
+    "speed": 50.37,
+    "fuel": 98.97,
+    "odometer": 1020.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787248,
+    "eventType": "LOCATION",
+    "lat": 40.733576,
+    "lng": -73.979974,
+    "speed": 29.76,
+    "fuel": 98.96,
+    "odometer": 1020.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787278,
+    "eventType": "LOCATION",
+    "lat": 40.733776,
+    "lng": -73.979724,
+    "speed": 38.11,
+    "fuel": 98.95,
+    "odometer": 1021.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787308,
+    "eventType": "LOCATION",
+    "lat": 40.733976,
+    "lng": -73.979474,
+    "speed": 50.99,
+    "fuel": 98.94,
+    "odometer": 1021.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787338,
+    "eventType": "LOCATION",
+    "lat": 40.734176,
+    "lng": -73.979224,
+    "speed": 43.08,
+    "fuel": 98.93,
+    "odometer": 1021.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787368,
+    "eventType": "LOCATION",
+    "lat": 40.734376,
+    "lng": -73.978974,
+    "speed": 37.76,
+    "fuel": 98.92,
+    "odometer": 1021.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787398,
+    "eventType": "LOCATION",
+    "lat": 40.734576,
+    "lng": -73.978724,
+    "speed": 32.87,
+    "fuel": 98.91,
+    "odometer": 1021.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787428,
+    "eventType": "LOCATION",
+    "lat": 40.734776,
+    "lng": -73.978474,
+    "speed": 33.43,
+    "fuel": 98.9,
+    "odometer": 1022.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787458,
+    "eventType": "LOCATION",
+    "lat": 40.734976,
+    "lng": -73.978224,
+    "speed": 31.28,
+    "fuel": 98.89,
+    "odometer": 1022.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787488,
+    "eventType": "LOCATION",
+    "lat": 40.735176,
+    "lng": -73.977974,
+    "speed": 51.16,
+    "fuel": 98.88,
+    "odometer": 1022.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787518,
+    "eventType": "LOCATION",
+    "lat": 40.735376,
+    "lng": -73.977724,
+    "speed": 42.74,
+    "fuel": 98.87,
+    "odometer": 1022.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787548,
+    "eventType": "LOCATION",
+    "lat": 40.735576,
+    "lng": -73.977474,
+    "speed": 32.56,
+    "fuel": 98.86,
+    "odometer": 1022.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787578,
+    "eventType": "LOCATION",
+    "lat": 40.735776,
+    "lng": -73.977224,
+    "speed": 54.23,
+    "fuel": 98.85,
+    "odometer": 1023.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787608,
+    "eventType": "LOCATION",
+    "lat": 40.735976,
+    "lng": -73.976974,
+    "speed": 52.91,
+    "fuel": 98.84,
+    "odometer": 1023.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787638,
+    "eventType": "LOCATION",
+    "lat": 40.736176,
+    "lng": -73.976724,
+    "speed": 28.33,
+    "fuel": 98.83,
+    "odometer": 1023.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787668,
+    "eventType": "LOCATION",
+    "lat": 40.736376,
+    "lng": -73.976474,
+    "speed": 45.57,
+    "fuel": 98.82,
+    "odometer": 1023.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787698,
+    "eventType": "LOCATION",
+    "lat": 40.736576,
+    "lng": -73.976224,
+    "speed": 36.02,
+    "fuel": 98.81,
+    "odometer": 1023.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787728,
+    "eventType": "LOCATION",
+    "lat": 40.736776,
+    "lng": -73.975974,
+    "speed": 40.27,
+    "fuel": 98.8,
+    "odometer": 1024.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787758,
+    "eventType": "LOCATION",
+    "lat": 40.736976,
+    "lng": -73.975724,
+    "speed": 43.02,
+    "fuel": 98.79,
+    "odometer": 1024.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787788,
+    "eventType": "LOCATION",
+    "lat": 40.737176,
+    "lng": -73.975474,
+    "speed": 52.32,
+    "fuel": 98.78,
+    "odometer": 1024.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787818,
+    "eventType": "LOCATION",
+    "lat": 40.737376,
+    "lng": -73.975224,
+    "speed": 27.89,
+    "fuel": 98.77,
+    "odometer": 1024.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787848,
+    "eventType": "LOCATION",
+    "lat": 40.737576,
+    "lng": -73.974974,
+    "speed": 48.49,
+    "fuel": 98.76,
+    "odometer": 1024.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787878,
+    "eventType": "LOCATION",
+    "lat": 40.737776,
+    "lng": -73.974724,
+    "speed": 34.19,
+    "fuel": 98.75,
+    "odometer": 1025.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787908,
+    "eventType": "LOCATION",
+    "lat": 40.737976,
+    "lng": -73.974474,
+    "speed": 48.0,
+    "fuel": 98.74,
+    "odometer": 1025.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787938,
+    "eventType": "LOCATION",
+    "lat": 40.738176,
+    "lng": -73.974224,
+    "speed": 33.05,
+    "fuel": 98.73,
+    "odometer": 1025.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787968,
+    "eventType": "LOCATION",
+    "lat": 40.738376,
+    "lng": -73.973974,
+    "speed": 25.4,
+    "fuel": 98.72,
+    "odometer": 1025.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762787998,
+    "eventType": "LOCATION",
+    "lat": 40.738576,
+    "lng": -73.973724,
+    "speed": 30.69,
+    "fuel": 98.71,
+    "odometer": 1025.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788028,
+    "eventType": "LOCATION",
+    "lat": 40.738776,
+    "lng": -73.973474,
+    "speed": 51.95,
+    "fuel": 98.7,
+    "odometer": 1026.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788058,
+    "eventType": "LOCATION",
+    "lat": 40.738976,
+    "lng": -73.973224,
+    "speed": 46.59,
+    "fuel": 98.69,
+    "odometer": 1026.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788088,
+    "eventType": "LOCATION",
+    "lat": 40.739176,
+    "lng": -73.972974,
+    "speed": 33.27,
+    "fuel": 98.68,
+    "odometer": 1026.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788118,
+    "eventType": "LOCATION",
+    "lat": 40.739376,
+    "lng": -73.972724,
+    "speed": 28.68,
+    "fuel": 98.67,
+    "odometer": 1026.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788148,
+    "eventType": "LOCATION",
+    "lat": 40.739576,
+    "lng": -73.972474,
+    "speed": 34.68,
+    "fuel": 98.66,
+    "odometer": 1026.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788178,
+    "eventType": "LOCATION",
+    "lat": 40.739776,
+    "lng": -73.972224,
+    "speed": 48.83,
+    "fuel": 98.65,
+    "odometer": 1027.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788208,
+    "eventType": "LOCATION",
+    "lat": 40.739976,
+    "lng": -73.971974,
+    "speed": 46.95,
+    "fuel": 98.64,
+    "odometer": 1027.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788238,
+    "eventType": "LOCATION",
+    "lat": 40.740176,
+    "lng": -73.971724,
+    "speed": 46.36,
+    "fuel": 98.63,
+    "odometer": 1027.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788268,
+    "eventType": "LOCATION",
+    "lat": 40.740376,
+    "lng": -73.971474,
+    "speed": 36.44,
+    "fuel": 98.62,
+    "odometer": 1027.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788298,
+    "eventType": "LOCATION",
+    "lat": 40.740576,
+    "lng": -73.971224,
+    "speed": 54.54,
+    "fuel": 98.61,
+    "odometer": 1027.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788328,
+    "eventType": "LOCATION",
+    "lat": 40.740776,
+    "lng": -73.970974,
+    "speed": 42.32,
+    "fuel": 98.6,
+    "odometer": 1028.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788358,
+    "eventType": "LOCATION",
+    "lat": 40.740976,
+    "lng": -73.970724,
+    "speed": 48.86,
+    "fuel": 98.59,
+    "odometer": 1028.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788388,
+    "eventType": "LOCATION",
+    "lat": 40.741176,
+    "lng": -73.970474,
+    "speed": 30.05,
+    "fuel": 98.58,
+    "odometer": 1028.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788418,
+    "eventType": "LOCATION",
+    "lat": 40.741376,
+    "lng": -73.970224,
+    "speed": 30.37,
+    "fuel": 98.57,
+    "odometer": 1028.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788448,
+    "eventType": "LOCATION",
+    "lat": 40.741576,
+    "lng": -73.969974,
+    "speed": 35.02,
+    "fuel": 98.56,
+    "odometer": 1028.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788478,
+    "eventType": "LOCATION",
+    "lat": 40.741776,
+    "lng": -73.969724,
+    "speed": 51.02,
+    "fuel": 98.55,
+    "odometer": 1029.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788508,
+    "eventType": "LOCATION",
+    "lat": 40.741976,
+    "lng": -73.969474,
+    "speed": 37.15,
+    "fuel": 98.54,
+    "odometer": 1029.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788538,
+    "eventType": "LOCATION",
+    "lat": 40.742176,
+    "lng": -73.969224,
+    "speed": 37.67,
+    "fuel": 98.53,
+    "odometer": 1029.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788568,
+    "eventType": "LOCATION",
+    "lat": 40.742376,
+    "lng": -73.968974,
+    "speed": 35.44,
+    "fuel": 98.52,
+    "odometer": 1029.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788598,
+    "eventType": "LOCATION",
+    "lat": 40.742576,
+    "lng": -73.968724,
+    "speed": 28.01,
+    "fuel": 98.51,
+    "odometer": 1029.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788628,
+    "eventType": "LOCATION",
+    "lat": 40.742776,
+    "lng": -73.968474,
+    "speed": 35.21,
+    "fuel": 98.5,
+    "odometer": 1030.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788658,
+    "eventType": "LOCATION",
+    "lat": 40.742976,
+    "lng": -73.968224,
+    "speed": 33.26,
+    "fuel": 98.49,
+    "odometer": 1030.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788688,
+    "eventType": "LOCATION",
+    "lat": 40.743176,
+    "lng": -73.967974,
+    "speed": 42.92,
+    "fuel": 98.48,
+    "odometer": 1030.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788718,
+    "eventType": "LOCATION",
+    "lat": 40.743376,
+    "lng": -73.967724,
+    "speed": 30.43,
+    "fuel": 98.47,
+    "odometer": 1030.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788748,
+    "eventType": "LOCATION",
+    "lat": 40.743576,
+    "lng": -73.967474,
+    "speed": 36.78,
+    "fuel": 98.46,
+    "odometer": 1030.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788778,
+    "eventType": "LOCATION",
+    "lat": 40.743776,
+    "lng": -73.967224,
+    "speed": 27.13,
+    "fuel": 98.45,
+    "odometer": 1031.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788808,
+    "eventType": "LOCATION",
+    "lat": 40.743976,
+    "lng": -73.966974,
+    "speed": 39.31,
+    "fuel": 98.44,
+    "odometer": 1031.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788838,
+    "eventType": "LOCATION",
+    "lat": 40.744176,
+    "lng": -73.966724,
+    "speed": 27.35,
+    "fuel": 98.43,
+    "odometer": 1031.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788868,
+    "eventType": "LOCATION",
+    "lat": 40.744376,
+    "lng": -73.966474,
+    "speed": 29.63,
+    "fuel": 98.42,
+    "odometer": 1031.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788898,
+    "eventType": "LOCATION",
+    "lat": 40.744576,
+    "lng": -73.966224,
+    "speed": 36.05,
+    "fuel": 98.41,
+    "odometer": 1031.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788928,
+    "eventType": "LOCATION",
+    "lat": 40.744776,
+    "lng": -73.965974,
+    "speed": 52.71,
+    "fuel": 98.4,
+    "odometer": 1032.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788958,
+    "eventType": "LOCATION",
+    "lat": 40.744976,
+    "lng": -73.965724,
+    "speed": 27.24,
+    "fuel": 98.39,
+    "odometer": 1032.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762788988,
+    "eventType": "LOCATION",
+    "lat": 40.745176,
+    "lng": -73.965474,
+    "speed": 52.87,
+    "fuel": 98.38,
+    "odometer": 1032.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789018,
+    "eventType": "LOCATION",
+    "lat": 40.745376,
+    "lng": -73.965224,
+    "speed": 48.16,
+    "fuel": 98.37,
+    "odometer": 1032.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789048,
+    "eventType": "LOCATION",
+    "lat": 40.745576,
+    "lng": -73.964974,
+    "speed": 33.86,
+    "fuel": 98.36,
+    "odometer": 1032.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789078,
+    "eventType": "LOCATION",
+    "lat": 40.745776,
+    "lng": -73.964724,
+    "speed": 34.33,
+    "fuel": 98.35,
+    "odometer": 1033.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789108,
+    "eventType": "LOCATION",
+    "lat": 40.745976,
+    "lng": -73.964474,
+    "speed": 47.97,
+    "fuel": 98.34,
+    "odometer": 1033.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789138,
+    "eventType": "LOCATION",
+    "lat": 40.746176,
+    "lng": -73.964224,
+    "speed": 36.03,
+    "fuel": 98.33,
+    "odometer": 1033.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789168,
+    "eventType": "LOCATION",
+    "lat": 40.746376,
+    "lng": -73.963974,
+    "speed": 54.53,
+    "fuel": 98.32,
+    "odometer": 1033.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789198,
+    "eventType": "LOCATION",
+    "lat": 40.746576,
+    "lng": -73.963724,
+    "speed": 32.52,
+    "fuel": 98.31,
+    "odometer": 1033.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789228,
+    "eventType": "LOCATION",
+    "lat": 40.746776,
+    "lng": -73.963474,
+    "speed": 31.79,
+    "fuel": 98.3,
+    "odometer": 1034.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789258,
+    "eventType": "LOCATION",
+    "lat": 40.746976,
+    "lng": -73.963224,
+    "speed": 41.36,
+    "fuel": 98.29,
+    "odometer": 1034.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789288,
+    "eventType": "LOCATION",
+    "lat": 40.747176,
+    "lng": -73.962974,
+    "speed": 44.0,
+    "fuel": 98.28,
+    "odometer": 1034.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789318,
+    "eventType": "LOCATION",
+    "lat": 40.747376,
+    "lng": -73.962724,
+    "speed": 51.68,
+    "fuel": 98.27,
+    "odometer": 1034.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789348,
+    "eventType": "LOCATION",
+    "lat": 40.747576,
+    "lng": -73.962474,
+    "speed": 25.79,
+    "fuel": 98.26,
+    "odometer": 1034.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789378,
+    "eventType": "LOCATION",
+    "lat": 40.747776,
+    "lng": -73.962224,
+    "speed": 51.78,
+    "fuel": 98.25,
+    "odometer": 1035.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789408,
+    "eventType": "LOCATION",
+    "lat": 40.747976,
+    "lng": -73.961974,
+    "speed": 25.82,
+    "fuel": 98.24,
+    "odometer": 1035.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789438,
+    "eventType": "LOCATION",
+    "lat": 40.748176,
+    "lng": -73.961724,
+    "speed": 35.55,
+    "fuel": 98.23,
+    "odometer": 1035.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789468,
+    "eventType": "LOCATION",
+    "lat": 40.748376,
+    "lng": -73.961474,
+    "speed": 26.63,
+    "fuel": 98.22,
+    "odometer": 1035.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789498,
+    "eventType": "LOCATION",
+    "lat": 40.748576,
+    "lng": -73.961224,
+    "speed": 31.55,
+    "fuel": 98.21,
+    "odometer": 1035.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789528,
+    "eventType": "LOCATION",
+    "lat": 40.748776,
+    "lng": -73.960974,
+    "speed": 28.85,
+    "fuel": 98.2,
+    "odometer": 1036.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789558,
+    "eventType": "LOCATION",
+    "lat": 40.748976,
+    "lng": -73.960724,
+    "speed": 34.43,
+    "fuel": 98.19,
+    "odometer": 1036.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789588,
+    "eventType": "LOCATION",
+    "lat": 40.749176,
+    "lng": -73.960474,
+    "speed": 27.4,
+    "fuel": 98.18,
+    "odometer": 1036.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789618,
+    "eventType": "LOCATION",
+    "lat": 40.749376,
+    "lng": -73.960224,
+    "speed": 30.59,
+    "fuel": 98.17,
+    "odometer": 1036.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789648,
+    "eventType": "LOCATION",
+    "lat": 40.749576,
+    "lng": -73.959974,
+    "speed": 25.83,
+    "fuel": 98.16,
+    "odometer": 1036.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789678,
+    "eventType": "LOCATION",
+    "lat": 40.749776,
+    "lng": -73.959724,
+    "speed": 26.8,
+    "fuel": 98.15,
+    "odometer": 1037.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789708,
+    "eventType": "LOCATION",
+    "lat": 40.749976,
+    "lng": -73.959474,
+    "speed": 38.85,
+    "fuel": 98.14,
+    "odometer": 1037.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789738,
+    "eventType": "LOCATION",
+    "lat": 40.750176,
+    "lng": -73.959224,
+    "speed": 43.69,
+    "fuel": 98.13,
+    "odometer": 1037.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789768,
+    "eventType": "LOCATION",
+    "lat": 40.750376,
+    "lng": -73.958974,
+    "speed": 26.21,
+    "fuel": 98.12,
+    "odometer": 1037.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789798,
+    "eventType": "LOCATION",
+    "lat": 40.750576,
+    "lng": -73.958724,
+    "speed": 27.04,
+    "fuel": 98.11,
+    "odometer": 1037.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789828,
+    "eventType": "LOCATION",
+    "lat": 40.750776,
+    "lng": -73.958474,
+    "speed": 29.0,
+    "fuel": 98.1,
+    "odometer": 1038.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789858,
+    "eventType": "LOCATION",
+    "lat": 40.750976,
+    "lng": -73.958224,
+    "speed": 45.22,
+    "fuel": 98.09,
+    "odometer": 1038.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789888,
+    "eventType": "LOCATION",
+    "lat": 40.751176,
+    "lng": -73.957974,
+    "speed": 38.59,
+    "fuel": 98.08,
+    "odometer": 1038.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789918,
+    "eventType": "LOCATION",
+    "lat": 40.751376,
+    "lng": -73.957724,
+    "speed": 44.97,
+    "fuel": 98.07,
+    "odometer": 1038.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789948,
+    "eventType": "LOCATION",
+    "lat": 40.751576,
+    "lng": -73.957474,
+    "speed": 44.48,
+    "fuel": 98.06,
+    "odometer": 1038.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762789978,
+    "eventType": "LOCATION",
+    "lat": 40.751776,
+    "lng": -73.957224,
+    "speed": 45.4,
+    "fuel": 98.05,
+    "odometer": 1039.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790008,
+    "eventType": "LOCATION",
+    "lat": 40.751976,
+    "lng": -73.956974,
+    "speed": 52.47,
+    "fuel": 98.04,
+    "odometer": 1039.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790038,
+    "eventType": "LOCATION",
+    "lat": 40.752176,
+    "lng": -73.956724,
+    "speed": 51.55,
+    "fuel": 98.03,
+    "odometer": 1039.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790068,
+    "eventType": "LOCATION",
+    "lat": 40.752376,
+    "lng": -73.956474,
+    "speed": 25.43,
+    "fuel": 98.02,
+    "odometer": 1039.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790098,
+    "eventType": "LOCATION",
+    "lat": 40.752576,
+    "lng": -73.956224,
+    "speed": 54.24,
+    "fuel": 98.01,
+    "odometer": 1039.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790128,
+    "eventType": "LOCATION",
+    "lat": 40.752776,
+    "lng": -73.955974,
+    "speed": 26.86,
+    "fuel": 98.0,
+    "odometer": 1040.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790158,
+    "eventType": "LOCATION",
+    "lat": 40.752976,
+    "lng": -73.955724,
+    "speed": 39.74,
+    "fuel": 97.99,
+    "odometer": 1040.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790188,
+    "eventType": "LOCATION",
+    "lat": 40.753176,
+    "lng": -73.955474,
+    "speed": 40.86,
+    "fuel": 97.98,
+    "odometer": 1040.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790218,
+    "eventType": "LOCATION",
+    "lat": 40.753376,
+    "lng": -73.955224,
+    "speed": 31.28,
+    "fuel": 97.97,
+    "odometer": 1040.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790248,
+    "eventType": "LOCATION",
+    "lat": 40.753576,
+    "lng": -73.954974,
+    "speed": 25.86,
+    "fuel": 97.96,
+    "odometer": 1040.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790278,
+    "eventType": "LOCATION",
+    "lat": 40.753776,
+    "lng": -73.954724,
+    "speed": 28.8,
+    "fuel": 97.95,
+    "odometer": 1041.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790308,
+    "eventType": "LOCATION",
+    "lat": 40.753976,
+    "lng": -73.954474,
+    "speed": 48.37,
+    "fuel": 97.94,
+    "odometer": 1041.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790338,
+    "eventType": "LOCATION",
+    "lat": 40.754176,
+    "lng": -73.954224,
+    "speed": 32.81,
+    "fuel": 97.93,
+    "odometer": 1041.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790368,
+    "eventType": "LOCATION",
+    "lat": 40.754376,
+    "lng": -73.953974,
+    "speed": 54.55,
+    "fuel": 97.92,
+    "odometer": 1041.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790398,
+    "eventType": "LOCATION",
+    "lat": 40.754576,
+    "lng": -73.953724,
+    "speed": 44.7,
+    "fuel": 97.91,
+    "odometer": 1041.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790428,
+    "eventType": "LOCATION",
+    "lat": 40.754776,
+    "lng": -73.953474,
+    "speed": 40.06,
+    "fuel": 97.9,
+    "odometer": 1042.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790458,
+    "eventType": "LOCATION",
+    "lat": 40.754976,
+    "lng": -73.953224,
+    "speed": 36.33,
+    "fuel": 97.89,
+    "odometer": 1042.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790488,
+    "eventType": "LOCATION",
+    "lat": 40.755176,
+    "lng": -73.952974,
+    "speed": 29.44,
+    "fuel": 97.88,
+    "odometer": 1042.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790518,
+    "eventType": "LOCATION",
+    "lat": 40.755376,
+    "lng": -73.952724,
+    "speed": 45.0,
+    "fuel": 97.87,
+    "odometer": 1042.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790548,
+    "eventType": "LOCATION",
+    "lat": 40.755576,
+    "lng": -73.952474,
+    "speed": 35.02,
+    "fuel": 97.86,
+    "odometer": 1042.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790578,
+    "eventType": "LOCATION",
+    "lat": 40.755776,
+    "lng": -73.952224,
+    "speed": 41.12,
+    "fuel": 97.85,
+    "odometer": 1043.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790608,
+    "eventType": "LOCATION",
+    "lat": 40.755976,
+    "lng": -73.951974,
+    "speed": 30.83,
+    "fuel": 97.84,
+    "odometer": 1043.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790638,
+    "eventType": "LOCATION",
+    "lat": 40.756176,
+    "lng": -73.951724,
+    "speed": 50.99,
+    "fuel": 97.83,
+    "odometer": 1043.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790668,
+    "eventType": "LOCATION",
+    "lat": 40.756376,
+    "lng": -73.951474,
+    "speed": 42.18,
+    "fuel": 97.82,
+    "odometer": 1043.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790698,
+    "eventType": "LOCATION",
+    "lat": 40.756576,
+    "lng": -73.951224,
+    "speed": 42.87,
+    "fuel": 97.81,
+    "odometer": 1043.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790728,
+    "eventType": "LOCATION",
+    "lat": 40.756776,
+    "lng": -73.950974,
+    "speed": 41.98,
+    "fuel": 97.8,
+    "odometer": 1044.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790758,
+    "eventType": "LOCATION",
+    "lat": 40.756976,
+    "lng": -73.950724,
+    "speed": 35.44,
+    "fuel": 97.79,
+    "odometer": 1044.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790788,
+    "eventType": "LOCATION",
+    "lat": 40.757176,
+    "lng": -73.950474,
+    "speed": 36.77,
+    "fuel": 97.78,
+    "odometer": 1044.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790818,
+    "eventType": "LOCATION",
+    "lat": 40.757376,
+    "lng": -73.950224,
+    "speed": 27.05,
+    "fuel": 97.77,
+    "odometer": 1044.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790848,
+    "eventType": "LOCATION",
+    "lat": 40.757576,
+    "lng": -73.949974,
+    "speed": 43.1,
+    "fuel": 97.76,
+    "odometer": 1044.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790878,
+    "eventType": "LOCATION",
+    "lat": 40.757776,
+    "lng": -73.949724,
+    "speed": 35.1,
+    "fuel": 97.75,
+    "odometer": 1045.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790908,
+    "eventType": "LOCATION",
+    "lat": 40.757976,
+    "lng": -73.949474,
+    "speed": 26.86,
+    "fuel": 97.74,
+    "odometer": 1045.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790938,
+    "eventType": "LOCATION",
+    "lat": 40.758176,
+    "lng": -73.949224,
+    "speed": 49.79,
+    "fuel": 97.73,
+    "odometer": 1045.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790968,
+    "eventType": "LOCATION",
+    "lat": 40.758376,
+    "lng": -73.948974,
+    "speed": 44.17,
+    "fuel": 97.72,
+    "odometer": 1045.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762790998,
+    "eventType": "LOCATION",
+    "lat": 40.758576,
+    "lng": -73.948724,
+    "speed": 26.37,
+    "fuel": 97.71,
+    "odometer": 1045.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791028,
+    "eventType": "LOCATION",
+    "lat": 40.758776,
+    "lng": -73.948474,
+    "speed": 32.58,
+    "fuel": 97.7,
+    "odometer": 1046.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791058,
+    "eventType": "LOCATION",
+    "lat": 40.758976,
+    "lng": -73.948224,
+    "speed": 33.63,
+    "fuel": 97.69,
+    "odometer": 1046.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791088,
+    "eventType": "LOCATION",
+    "lat": 40.759176,
+    "lng": -73.947974,
+    "speed": 53.41,
+    "fuel": 97.68,
+    "odometer": 1046.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791118,
+    "eventType": "LOCATION",
+    "lat": 40.759376,
+    "lng": -73.947724,
+    "speed": 27.65,
+    "fuel": 97.67,
+    "odometer": 1046.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791148,
+    "eventType": "LOCATION",
+    "lat": 40.759576,
+    "lng": -73.947474,
+    "speed": 33.3,
+    "fuel": 97.66,
+    "odometer": 1046.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791178,
+    "eventType": "LOCATION",
+    "lat": 40.759776,
+    "lng": -73.947224,
+    "speed": 51.84,
+    "fuel": 97.65,
+    "odometer": 1047.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791208,
+    "eventType": "LOCATION",
+    "lat": 40.759976,
+    "lng": -73.946974,
+    "speed": 33.04,
+    "fuel": 97.64,
+    "odometer": 1047.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791238,
+    "eventType": "LOCATION",
+    "lat": 40.760176,
+    "lng": -73.946724,
+    "speed": 51.57,
+    "fuel": 97.63,
+    "odometer": 1047.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791268,
+    "eventType": "LOCATION",
+    "lat": 40.760376,
+    "lng": -73.946474,
+    "speed": 27.4,
+    "fuel": 97.62,
+    "odometer": 1047.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791298,
+    "eventType": "LOCATION",
+    "lat": 40.760576,
+    "lng": -73.946224,
+    "speed": 51.94,
+    "fuel": 97.61,
+    "odometer": 1047.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791328,
+    "eventType": "LOCATION",
+    "lat": 40.760776,
+    "lng": -73.945974,
+    "speed": 31.98,
+    "fuel": 97.6,
+    "odometer": 1048.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791358,
+    "eventType": "LOCATION",
+    "lat": 40.760976,
+    "lng": -73.945724,
+    "speed": 37.65,
+    "fuel": 97.59,
+    "odometer": 1048.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791388,
+    "eventType": "LOCATION",
+    "lat": 40.761176,
+    "lng": -73.945474,
+    "speed": 32.19,
+    "fuel": 97.58,
+    "odometer": 1048.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791418,
+    "eventType": "LOCATION",
+    "lat": 40.761376,
+    "lng": -73.945224,
+    "speed": 54.16,
+    "fuel": 97.57,
+    "odometer": 1048.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791448,
+    "eventType": "LOCATION",
+    "lat": 40.761576,
+    "lng": -73.944974,
+    "speed": 49.35,
+    "fuel": 97.56,
+    "odometer": 1048.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791478,
+    "eventType": "LOCATION",
+    "lat": 40.761776,
+    "lng": -73.944724,
+    "speed": 25.64,
+    "fuel": 97.55,
+    "odometer": 1049.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791508,
+    "eventType": "LOCATION",
+    "lat": 40.761976,
+    "lng": -73.944474,
+    "speed": 37.29,
+    "fuel": 97.54,
+    "odometer": 1049.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791538,
+    "eventType": "LOCATION",
+    "lat": 40.762176,
+    "lng": -73.944224,
+    "speed": 46.42,
+    "fuel": 97.53,
+    "odometer": 1049.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791568,
+    "eventType": "LOCATION",
+    "lat": 40.762376,
+    "lng": -73.943974,
+    "speed": 40.27,
+    "fuel": 97.52,
+    "odometer": 1049.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791598,
+    "eventType": "LOCATION",
+    "lat": 40.762576,
+    "lng": -73.943724,
+    "speed": 51.66,
+    "fuel": 97.51,
+    "odometer": 1049.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791628,
+    "eventType": "LOCATION",
+    "lat": 40.762776,
+    "lng": -73.943474,
+    "speed": 28.96,
+    "fuel": 97.5,
+    "odometer": 1050.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791658,
+    "eventType": "LOCATION",
+    "lat": 40.762976,
+    "lng": -73.943224,
+    "speed": 35.11,
+    "fuel": 97.49,
+    "odometer": 1050.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791688,
+    "eventType": "LOCATION",
+    "lat": 40.763176,
+    "lng": -73.942974,
+    "speed": 35.71,
+    "fuel": 97.48,
+    "odometer": 1050.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791718,
+    "eventType": "LOCATION",
+    "lat": 40.763376,
+    "lng": -73.942724,
+    "speed": 41.21,
+    "fuel": 97.47,
+    "odometer": 1050.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791748,
+    "eventType": "LOCATION",
+    "lat": 40.763576,
+    "lng": -73.942474,
+    "speed": 28.3,
+    "fuel": 97.46,
+    "odometer": 1050.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791778,
+    "eventType": "LOCATION",
+    "lat": 40.763776,
+    "lng": -73.942224,
+    "speed": 43.73,
+    "fuel": 97.45,
+    "odometer": 1051.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791808,
+    "eventType": "LOCATION",
+    "lat": 40.763976,
+    "lng": -73.941974,
+    "speed": 43.85,
+    "fuel": 97.44,
+    "odometer": 1051.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791838,
+    "eventType": "LOCATION",
+    "lat": 40.764176,
+    "lng": -73.941724,
+    "speed": 42.39,
+    "fuel": 97.43,
+    "odometer": 1051.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791868,
+    "eventType": "LOCATION",
+    "lat": 40.764376,
+    "lng": -73.941474,
+    "speed": 33.41,
+    "fuel": 97.42,
+    "odometer": 1051.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791898,
+    "eventType": "LOCATION",
+    "lat": 40.764576,
+    "lng": -73.941224,
+    "speed": 26.34,
+    "fuel": 97.41,
+    "odometer": 1051.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791928,
+    "eventType": "LOCATION",
+    "lat": 40.764776,
+    "lng": -73.940974,
+    "speed": 40.3,
+    "fuel": 97.4,
+    "odometer": 1052.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791958,
+    "eventType": "LOCATION",
+    "lat": 40.764976,
+    "lng": -73.940724,
+    "speed": 36.35,
+    "fuel": 97.39,
+    "odometer": 1052.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762791988,
+    "eventType": "LOCATION",
+    "lat": 40.765176,
+    "lng": -73.940474,
+    "speed": 47.09,
+    "fuel": 97.38,
+    "odometer": 1052.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792018,
+    "eventType": "LOCATION",
+    "lat": 40.765376,
+    "lng": -73.940224,
+    "speed": 53.25,
+    "fuel": 97.37,
+    "odometer": 1052.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792048,
+    "eventType": "LOCATION",
+    "lat": 40.765576,
+    "lng": -73.939974,
+    "speed": 41.8,
+    "fuel": 97.36,
+    "odometer": 1052.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792078,
+    "eventType": "LOCATION",
+    "lat": 40.765776,
+    "lng": -73.939724,
+    "speed": 54.61,
+    "fuel": 97.35,
+    "odometer": 1053.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792108,
+    "eventType": "LOCATION",
+    "lat": 40.765976,
+    "lng": -73.939474,
+    "speed": 29.78,
+    "fuel": 97.34,
+    "odometer": 1053.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792138,
+    "eventType": "LOCATION",
+    "lat": 40.766176,
+    "lng": -73.939224,
+    "speed": 40.57,
+    "fuel": 97.33,
+    "odometer": 1053.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792168,
+    "eventType": "LOCATION",
+    "lat": 40.766376,
+    "lng": -73.938974,
+    "speed": 46.48,
+    "fuel": 97.32,
+    "odometer": 1053.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792198,
+    "eventType": "LOCATION",
+    "lat": 40.766576,
+    "lng": -73.938724,
+    "speed": 37.03,
+    "fuel": 97.31,
+    "odometer": 1053.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792228,
+    "eventType": "LOCATION",
+    "lat": 40.766776,
+    "lng": -73.938474,
+    "speed": 31.03,
+    "fuel": 97.3,
+    "odometer": 1054.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792258,
+    "eventType": "LOCATION",
+    "lat": 40.766976,
+    "lng": -73.938224,
+    "speed": 53.53,
+    "fuel": 97.29,
+    "odometer": 1054.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792288,
+    "eventType": "LOCATION",
+    "lat": 40.767176,
+    "lng": -73.937974,
+    "speed": 47.71,
+    "fuel": 97.28,
+    "odometer": 1054.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792318,
+    "eventType": "LOCATION",
+    "lat": 40.767376,
+    "lng": -73.937724,
+    "speed": 50.5,
+    "fuel": 97.27,
+    "odometer": 1054.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792348,
+    "eventType": "LOCATION",
+    "lat": 40.767576,
+    "lng": -73.937474,
+    "speed": 30.74,
+    "fuel": 97.26,
+    "odometer": 1054.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792378,
+    "eventType": "LOCATION",
+    "lat": 40.767776,
+    "lng": -73.937224,
+    "speed": 48.89,
+    "fuel": 97.25,
+    "odometer": 1055.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792408,
+    "eventType": "LOCATION",
+    "lat": 40.767976,
+    "lng": -73.936974,
+    "speed": 27.95,
+    "fuel": 97.24,
+    "odometer": 1055.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792438,
+    "eventType": "LOCATION",
+    "lat": 40.768176,
+    "lng": -73.936724,
+    "speed": 35.78,
+    "fuel": 97.23,
+    "odometer": 1055.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792468,
+    "eventType": "LOCATION",
+    "lat": 40.768376,
+    "lng": -73.936474,
+    "speed": 53.56,
+    "fuel": 97.22,
+    "odometer": 1055.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792498,
+    "eventType": "LOCATION",
+    "lat": 40.768576,
+    "lng": -73.936224,
+    "speed": 34.94,
+    "fuel": 97.21,
+    "odometer": 1055.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792528,
+    "eventType": "LOCATION",
+    "lat": 40.768776,
+    "lng": -73.935974,
+    "speed": 53.91,
+    "fuel": 97.2,
+    "odometer": 1056.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792558,
+    "eventType": "LOCATION",
+    "lat": 40.768976,
+    "lng": -73.935724,
+    "speed": 52.69,
+    "fuel": 97.19,
+    "odometer": 1056.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792588,
+    "eventType": "LOCATION",
+    "lat": 40.769176,
+    "lng": -73.935474,
+    "speed": 46.24,
+    "fuel": 97.18,
+    "odometer": 1056.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792618,
+    "eventType": "LOCATION",
+    "lat": 40.769376,
+    "lng": -73.935224,
+    "speed": 51.08,
+    "fuel": 97.17,
+    "odometer": 1056.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792648,
+    "eventType": "LOCATION",
+    "lat": 40.769576,
+    "lng": -73.934974,
+    "speed": 39.38,
+    "fuel": 97.16,
+    "odometer": 1056.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792678,
+    "eventType": "LOCATION",
+    "lat": 40.769776,
+    "lng": -73.934724,
+    "speed": 46.9,
+    "fuel": 97.15,
+    "odometer": 1057.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792708,
+    "eventType": "LOCATION",
+    "lat": 40.769976,
+    "lng": -73.934474,
+    "speed": 46.24,
+    "fuel": 97.14,
+    "odometer": 1057.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792738,
+    "eventType": "LOCATION",
+    "lat": 40.770176,
+    "lng": -73.934224,
+    "speed": 44.99,
+    "fuel": 97.13,
+    "odometer": 1057.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792768,
+    "eventType": "LOCATION",
+    "lat": 40.770376,
+    "lng": -73.933974,
+    "speed": 28.06,
+    "fuel": 97.12,
+    "odometer": 1057.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792798,
+    "eventType": "LOCATION",
+    "lat": 40.770576,
+    "lng": -73.933724,
+    "speed": 48.62,
+    "fuel": 97.11,
+    "odometer": 1057.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792828,
+    "eventType": "LOCATION",
+    "lat": 40.770776,
+    "lng": -73.933474,
+    "speed": 42.5,
+    "fuel": 97.1,
+    "odometer": 1058.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792858,
+    "eventType": "LOCATION",
+    "lat": 40.770976,
+    "lng": -73.933224,
+    "speed": 43.11,
+    "fuel": 97.09,
+    "odometer": 1058.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792888,
+    "eventType": "LOCATION",
+    "lat": 40.771176,
+    "lng": -73.932974,
+    "speed": 45.11,
+    "fuel": 97.08,
+    "odometer": 1058.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792918,
+    "eventType": "LOCATION",
+    "lat": 40.771376,
+    "lng": -73.932724,
+    "speed": 27.39,
+    "fuel": 97.07,
+    "odometer": 1058.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792948,
+    "eventType": "LOCATION",
+    "lat": 40.771576,
+    "lng": -73.932474,
+    "speed": 30.04,
+    "fuel": 97.06,
+    "odometer": 1058.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762792978,
+    "eventType": "LOCATION",
+    "lat": 40.771776,
+    "lng": -73.932224,
+    "speed": 29.23,
+    "fuel": 97.05,
+    "odometer": 1059.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793008,
+    "eventType": "LOCATION",
+    "lat": 40.771976,
+    "lng": -73.931974,
+    "speed": 38.99,
+    "fuel": 97.04,
+    "odometer": 1059.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793038,
+    "eventType": "LOCATION",
+    "lat": 40.772176,
+    "lng": -73.931724,
+    "speed": 31.89,
+    "fuel": 97.03,
+    "odometer": 1059.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793068,
+    "eventType": "LOCATION",
+    "lat": 40.772376,
+    "lng": -73.931474,
+    "speed": 36.29,
+    "fuel": 97.02,
+    "odometer": 1059.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793098,
+    "eventType": "LOCATION",
+    "lat": 40.772576,
+    "lng": -73.931224,
+    "speed": 31.32,
+    "fuel": 97.01,
+    "odometer": 1059.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793128,
+    "eventType": "LOCATION",
+    "lat": 40.772776,
+    "lng": -73.930974,
+    "speed": 48.84,
+    "fuel": 97.0,
+    "odometer": 1060.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793158,
+    "eventType": "LOCATION",
+    "lat": 40.772976,
+    "lng": -73.930724,
+    "speed": 26.1,
+    "fuel": 96.99,
+    "odometer": 1060.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793188,
+    "eventType": "LOCATION",
+    "lat": 40.773176,
+    "lng": -73.930474,
+    "speed": 52.26,
+    "fuel": 96.98,
+    "odometer": 1060.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793218,
+    "eventType": "LOCATION",
+    "lat": 40.773376,
+    "lng": -73.930224,
+    "speed": 38.42,
+    "fuel": 96.97,
+    "odometer": 1060.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793248,
+    "eventType": "LOCATION",
+    "lat": 40.773576,
+    "lng": -73.929974,
+    "speed": 37.44,
+    "fuel": 96.96,
+    "odometer": 1060.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793278,
+    "eventType": "LOCATION",
+    "lat": 40.773776,
+    "lng": -73.929724,
+    "speed": 41.37,
+    "fuel": 96.95,
+    "odometer": 1061.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793308,
+    "eventType": "LOCATION",
+    "lat": 40.773976,
+    "lng": -73.929474,
+    "speed": 31.78,
+    "fuel": 96.94,
+    "odometer": 1061.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793338,
+    "eventType": "LOCATION",
+    "lat": 40.774176,
+    "lng": -73.929224,
+    "speed": 44.19,
+    "fuel": 96.93,
+    "odometer": 1061.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793368,
+    "eventType": "LOCATION",
+    "lat": 40.774376,
+    "lng": -73.928974,
+    "speed": 42.88,
+    "fuel": 96.92,
+    "odometer": 1061.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793398,
+    "eventType": "LOCATION",
+    "lat": 40.774576,
+    "lng": -73.928724,
+    "speed": 53.92,
+    "fuel": 96.91,
+    "odometer": 1061.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793428,
+    "eventType": "LOCATION",
+    "lat": 40.774776,
+    "lng": -73.928474,
+    "speed": 33.22,
+    "fuel": 96.9,
+    "odometer": 1062.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793458,
+    "eventType": "LOCATION",
+    "lat": 40.774976,
+    "lng": -73.928224,
+    "speed": 40.21,
+    "fuel": 96.89,
+    "odometer": 1062.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793488,
+    "eventType": "LOCATION",
+    "lat": 40.775176,
+    "lng": -73.927974,
+    "speed": 31.33,
+    "fuel": 96.88,
+    "odometer": 1062.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793518,
+    "eventType": "LOCATION",
+    "lat": 40.775376,
+    "lng": -73.927724,
+    "speed": 52.79,
+    "fuel": 96.87,
+    "odometer": 1062.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793548,
+    "eventType": "LOCATION",
+    "lat": 40.775576,
+    "lng": -73.927474,
+    "speed": 41.72,
+    "fuel": 96.86,
+    "odometer": 1062.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793578,
+    "eventType": "LOCATION",
+    "lat": 40.775776,
+    "lng": -73.927224,
+    "speed": 39.64,
+    "fuel": 96.85,
+    "odometer": 1063.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793608,
+    "eventType": "LOCATION",
+    "lat": 40.775976,
+    "lng": -73.926974,
+    "speed": 39.81,
+    "fuel": 96.84,
+    "odometer": 1063.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793638,
+    "eventType": "LOCATION",
+    "lat": 40.776176,
+    "lng": -73.926724,
+    "speed": 29.96,
+    "fuel": 96.83,
+    "odometer": 1063.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793668,
+    "eventType": "LOCATION",
+    "lat": 40.776376,
+    "lng": -73.926474,
+    "speed": 41.83,
+    "fuel": 96.82,
+    "odometer": 1063.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793698,
+    "eventType": "LOCATION",
+    "lat": 40.776576,
+    "lng": -73.926224,
+    "speed": 27.21,
+    "fuel": 96.81,
+    "odometer": 1063.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793728,
+    "eventType": "LOCATION",
+    "lat": 40.776776,
+    "lng": -73.925974,
+    "speed": 45.98,
+    "fuel": 96.8,
+    "odometer": 1064.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793758,
+    "eventType": "LOCATION",
+    "lat": 40.776976,
+    "lng": -73.925724,
+    "speed": 32.58,
+    "fuel": 96.79,
+    "odometer": 1064.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793788,
+    "eventType": "LOCATION",
+    "lat": 40.777176,
+    "lng": -73.925474,
+    "speed": 36.41,
+    "fuel": 96.78,
+    "odometer": 1064.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793818,
+    "eventType": "LOCATION",
+    "lat": 40.777376,
+    "lng": -73.925224,
+    "speed": 49.43,
+    "fuel": 96.77,
+    "odometer": 1064.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793848,
+    "eventType": "LOCATION",
+    "lat": 40.777576,
+    "lng": -73.924974,
+    "speed": 31.2,
+    "fuel": 96.76,
+    "odometer": 1064.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793878,
+    "eventType": "LOCATION",
+    "lat": 40.777776,
+    "lng": -73.924724,
+    "speed": 37.29,
+    "fuel": 96.75,
+    "odometer": 1065.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793908,
+    "eventType": "LOCATION",
+    "lat": 40.777976,
+    "lng": -73.924474,
+    "speed": 42.67,
+    "fuel": 96.74,
+    "odometer": 1065.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793938,
+    "eventType": "LOCATION",
+    "lat": 40.778176,
+    "lng": -73.924224,
+    "speed": 28.61,
+    "fuel": 96.73,
+    "odometer": 1065.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793968,
+    "eventType": "LOCATION",
+    "lat": 40.778376,
+    "lng": -73.923974,
+    "speed": 28.48,
+    "fuel": 96.72,
+    "odometer": 1065.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762793998,
+    "eventType": "LOCATION",
+    "lat": 40.778576,
+    "lng": -73.923724,
+    "speed": 44.16,
+    "fuel": 96.71,
+    "odometer": 1065.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794028,
+    "eventType": "LOCATION",
+    "lat": 40.778776,
+    "lng": -73.923474,
+    "speed": 25.29,
+    "fuel": 96.7,
+    "odometer": 1066.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794058,
+    "eventType": "LOCATION",
+    "lat": 40.778976,
+    "lng": -73.923224,
+    "speed": 33.08,
+    "fuel": 96.69,
+    "odometer": 1066.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794088,
+    "eventType": "LOCATION",
+    "lat": 40.779176,
+    "lng": -73.922974,
+    "speed": 50.99,
+    "fuel": 96.68,
+    "odometer": 1066.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794118,
+    "eventType": "LOCATION",
+    "lat": 40.779376,
+    "lng": -73.922724,
+    "speed": 26.92,
+    "fuel": 96.67,
+    "odometer": 1066.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794148,
+    "eventType": "LOCATION",
+    "lat": 40.779576,
+    "lng": -73.922474,
+    "speed": 32.56,
+    "fuel": 96.66,
+    "odometer": 1066.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794178,
+    "eventType": "LOCATION",
+    "lat": 40.779776,
+    "lng": -73.922224,
+    "speed": 29.56,
+    "fuel": 96.65,
+    "odometer": 1067.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794208,
+    "eventType": "LOCATION",
+    "lat": 40.779976,
+    "lng": -73.921974,
+    "speed": 40.34,
+    "fuel": 96.64,
+    "odometer": 1067.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794238,
+    "eventType": "LOCATION",
+    "lat": 40.780176,
+    "lng": -73.921724,
+    "speed": 40.09,
+    "fuel": 96.63,
+    "odometer": 1067.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794268,
+    "eventType": "LOCATION",
+    "lat": 40.780376,
+    "lng": -73.921474,
+    "speed": 25.06,
+    "fuel": 96.62,
+    "odometer": 1067.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794298,
+    "eventType": "LOCATION",
+    "lat": 40.780576,
+    "lng": -73.921224,
+    "speed": 35.54,
+    "fuel": 96.61,
+    "odometer": 1067.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794328,
+    "eventType": "LOCATION",
+    "lat": 40.780776,
+    "lng": -73.920974,
+    "speed": 25.67,
+    "fuel": 96.6,
+    "odometer": 1068.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794358,
+    "eventType": "LOCATION",
+    "lat": 40.780976,
+    "lng": -73.920724,
+    "speed": 34.87,
+    "fuel": 96.59,
+    "odometer": 1068.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794388,
+    "eventType": "LOCATION",
+    "lat": 40.781176,
+    "lng": -73.920474,
+    "speed": 39.95,
+    "fuel": 96.58,
+    "odometer": 1068.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794418,
+    "eventType": "LOCATION",
+    "lat": 40.781376,
+    "lng": -73.920224,
+    "speed": 53.4,
+    "fuel": 96.57,
+    "odometer": 1068.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794448,
+    "eventType": "LOCATION",
+    "lat": 40.781576,
+    "lng": -73.919974,
+    "speed": 50.95,
+    "fuel": 96.56,
+    "odometer": 1068.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794478,
+    "eventType": "LOCATION",
+    "lat": 40.781776,
+    "lng": -73.919724,
+    "speed": 39.26,
+    "fuel": 96.55,
+    "odometer": 1069.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794508,
+    "eventType": "LOCATION",
+    "lat": 40.781976,
+    "lng": -73.919474,
+    "speed": 53.28,
+    "fuel": 96.54,
+    "odometer": 1069.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794538,
+    "eventType": "LOCATION",
+    "lat": 40.782176,
+    "lng": -73.919224,
+    "speed": 45.78,
+    "fuel": 96.53,
+    "odometer": 1069.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794568,
+    "eventType": "LOCATION",
+    "lat": 40.782376,
+    "lng": -73.918974,
+    "speed": 40.94,
+    "fuel": 96.52,
+    "odometer": 1069.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794598,
+    "eventType": "LOCATION",
+    "lat": 40.782576,
+    "lng": -73.918724,
+    "speed": 36.63,
+    "fuel": 96.51,
+    "odometer": 1069.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794628,
+    "eventType": "LOCATION",
+    "lat": 40.782776,
+    "lng": -73.918474,
+    "speed": 50.69,
+    "fuel": 96.5,
+    "odometer": 1070.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794658,
+    "eventType": "LOCATION",
+    "lat": 40.782976,
+    "lng": -73.918224,
+    "speed": 42.61,
+    "fuel": 96.49,
+    "odometer": 1070.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794688,
+    "eventType": "LOCATION",
+    "lat": 40.783176,
+    "lng": -73.917974,
+    "speed": 40.11,
+    "fuel": 96.48,
+    "odometer": 1070.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794718,
+    "eventType": "LOCATION",
+    "lat": 40.783376,
+    "lng": -73.917724,
+    "speed": 29.23,
+    "fuel": 96.47,
+    "odometer": 1070.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794748,
+    "eventType": "LOCATION",
+    "lat": 40.783576,
+    "lng": -73.917474,
+    "speed": 43.46,
+    "fuel": 96.46,
+    "odometer": 1070.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794778,
+    "eventType": "LOCATION",
+    "lat": 40.783776,
+    "lng": -73.917224,
+    "speed": 40.18,
+    "fuel": 96.45,
+    "odometer": 1071.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794808,
+    "eventType": "LOCATION",
+    "lat": 40.783976,
+    "lng": -73.916974,
+    "speed": 32.57,
+    "fuel": 96.44,
+    "odometer": 1071.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794838,
+    "eventType": "LOCATION",
+    "lat": 40.784176,
+    "lng": -73.916724,
+    "speed": 48.69,
+    "fuel": 96.43,
+    "odometer": 1071.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794868,
+    "eventType": "LOCATION",
+    "lat": 40.784376,
+    "lng": -73.916474,
+    "speed": 45.45,
+    "fuel": 96.42,
+    "odometer": 1071.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794898,
+    "eventType": "LOCATION",
+    "lat": 40.784576,
+    "lng": -73.916224,
+    "speed": 39.78,
+    "fuel": 96.41,
+    "odometer": 1071.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794928,
+    "eventType": "LOCATION",
+    "lat": 40.784776,
+    "lng": -73.915974,
+    "speed": 44.74,
+    "fuel": 96.4,
+    "odometer": 1072.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794958,
+    "eventType": "LOCATION",
+    "lat": 40.784976,
+    "lng": -73.915724,
+    "speed": 40.51,
+    "fuel": 96.39,
+    "odometer": 1072.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762794988,
+    "eventType": "LOCATION",
+    "lat": 40.785176,
+    "lng": -73.915474,
+    "speed": 46.42,
+    "fuel": 96.38,
+    "odometer": 1072.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795018,
+    "eventType": "LOCATION",
+    "lat": 40.785376,
+    "lng": -73.915224,
+    "speed": 42.45,
+    "fuel": 96.37,
+    "odometer": 1072.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795048,
+    "eventType": "LOCATION",
+    "lat": 40.785576,
+    "lng": -73.914974,
+    "speed": 41.34,
+    "fuel": 96.36,
+    "odometer": 1072.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795078,
+    "eventType": "LOCATION",
+    "lat": 40.785776,
+    "lng": -73.914724,
+    "speed": 27.92,
+    "fuel": 96.35,
+    "odometer": 1073.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795108,
+    "eventType": "LOCATION",
+    "lat": 40.785976,
+    "lng": -73.914474,
+    "speed": 40.49,
+    "fuel": 96.34,
+    "odometer": 1073.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795138,
+    "eventType": "LOCATION",
+    "lat": 40.786176,
+    "lng": -73.914224,
+    "speed": 30.79,
+    "fuel": 96.33,
+    "odometer": 1073.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795168,
+    "eventType": "LOCATION",
+    "lat": 40.786376,
+    "lng": -73.913974,
+    "speed": 45.07,
+    "fuel": 96.32,
+    "odometer": 1073.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795198,
+    "eventType": "LOCATION",
+    "lat": 40.786576,
+    "lng": -73.913724,
+    "speed": 40.99,
+    "fuel": 96.31,
+    "odometer": 1073.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795228,
+    "eventType": "LOCATION",
+    "lat": 40.786776,
+    "lng": -73.913474,
+    "speed": 45.45,
+    "fuel": 96.3,
+    "odometer": 1074.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795258,
+    "eventType": "LOCATION",
+    "lat": 40.786976,
+    "lng": -73.913224,
+    "speed": 30.66,
+    "fuel": 96.29,
+    "odometer": 1074.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795288,
+    "eventType": "LOCATION",
+    "lat": 40.787176,
+    "lng": -73.912974,
+    "speed": 36.14,
+    "fuel": 96.28,
+    "odometer": 1074.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795318,
+    "eventType": "LOCATION",
+    "lat": 40.787376,
+    "lng": -73.912724,
+    "speed": 28.19,
+    "fuel": 96.27,
+    "odometer": 1074.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795348,
+    "eventType": "LOCATION",
+    "lat": 40.787576,
+    "lng": -73.912474,
+    "speed": 50.92,
+    "fuel": 96.26,
+    "odometer": 1074.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795378,
+    "eventType": "LOCATION",
+    "lat": 40.787776,
+    "lng": -73.912224,
+    "speed": 51.83,
+    "fuel": 96.25,
+    "odometer": 1075.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795408,
+    "eventType": "LOCATION",
+    "lat": 40.787976,
+    "lng": -73.911974,
+    "speed": 51.28,
+    "fuel": 96.24,
+    "odometer": 1075.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795438,
+    "eventType": "LOCATION",
+    "lat": 40.788176,
+    "lng": -73.911724,
+    "speed": 51.34,
+    "fuel": 96.23,
+    "odometer": 1075.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795468,
+    "eventType": "LOCATION",
+    "lat": 40.788376,
+    "lng": -73.911474,
+    "speed": 37.79,
+    "fuel": 96.22,
+    "odometer": 1075.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795498,
+    "eventType": "LOCATION",
+    "lat": 40.788576,
+    "lng": -73.911224,
+    "speed": 28.75,
+    "fuel": 96.21,
+    "odometer": 1075.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795528,
+    "eventType": "LOCATION",
+    "lat": 40.788776,
+    "lng": -73.910974,
+    "speed": 51.6,
+    "fuel": 96.2,
+    "odometer": 1076.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795558,
+    "eventType": "LOCATION",
+    "lat": 40.788976,
+    "lng": -73.910724,
+    "speed": 27.8,
+    "fuel": 96.19,
+    "odometer": 1076.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795588,
+    "eventType": "LOCATION",
+    "lat": 40.789176,
+    "lng": -73.910474,
+    "speed": 36.46,
+    "fuel": 96.18,
+    "odometer": 1076.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795618,
+    "eventType": "LOCATION",
+    "lat": 40.789376,
+    "lng": -73.910224,
+    "speed": 29.44,
+    "fuel": 96.17,
+    "odometer": 1076.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795648,
+    "eventType": "LOCATION",
+    "lat": 40.789576,
+    "lng": -73.909974,
+    "speed": 32.66,
+    "fuel": 96.16,
+    "odometer": 1076.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795678,
+    "eventType": "LOCATION",
+    "lat": 40.789776,
+    "lng": -73.909724,
+    "speed": 46.44,
+    "fuel": 96.15,
+    "odometer": 1077.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795708,
+    "eventType": "LOCATION",
+    "lat": 40.789976,
+    "lng": -73.909474,
+    "speed": 48.2,
+    "fuel": 96.14,
+    "odometer": 1077.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795738,
+    "eventType": "LOCATION",
+    "lat": 40.790176,
+    "lng": -73.909224,
+    "speed": 40.51,
+    "fuel": 96.13,
+    "odometer": 1077.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795768,
+    "eventType": "LOCATION",
+    "lat": 40.790376,
+    "lng": -73.908974,
+    "speed": 48.56,
+    "fuel": 96.12,
+    "odometer": 1077.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795798,
+    "eventType": "LOCATION",
+    "lat": 40.790576,
+    "lng": -73.908724,
+    "speed": 49.64,
+    "fuel": 96.11,
+    "odometer": 1077.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795828,
+    "eventType": "LOCATION",
+    "lat": 40.790776,
+    "lng": -73.908474,
+    "speed": 48.62,
+    "fuel": 96.1,
+    "odometer": 1078.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795858,
+    "eventType": "LOCATION",
+    "lat": 40.790976,
+    "lng": -73.908224,
+    "speed": 53.48,
+    "fuel": 96.09,
+    "odometer": 1078.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795888,
+    "eventType": "LOCATION",
+    "lat": 40.791176,
+    "lng": -73.907974,
+    "speed": 37.11,
+    "fuel": 96.08,
+    "odometer": 1078.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795918,
+    "eventType": "LOCATION",
+    "lat": 40.791376,
+    "lng": -73.907724,
+    "speed": 52.61,
+    "fuel": 96.07,
+    "odometer": 1078.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795948,
+    "eventType": "LOCATION",
+    "lat": 40.791576,
+    "lng": -73.907474,
+    "speed": 29.57,
+    "fuel": 96.06,
+    "odometer": 1078.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762795978,
+    "eventType": "LOCATION",
+    "lat": 40.791776,
+    "lng": -73.907224,
+    "speed": 45.58,
+    "fuel": 96.05,
+    "odometer": 1079.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796008,
+    "eventType": "LOCATION",
+    "lat": 40.791976,
+    "lng": -73.906974,
+    "speed": 42.13,
+    "fuel": 96.04,
+    "odometer": 1079.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796038,
+    "eventType": "LOCATION",
+    "lat": 40.792176,
+    "lng": -73.906724,
+    "speed": 39.71,
+    "fuel": 96.03,
+    "odometer": 1079.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796068,
+    "eventType": "LOCATION",
+    "lat": 40.792376,
+    "lng": -73.906474,
+    "speed": 53.6,
+    "fuel": 96.02,
+    "odometer": 1079.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796098,
+    "eventType": "LOCATION",
+    "lat": 40.792576,
+    "lng": -73.906224,
+    "speed": 33.47,
+    "fuel": 96.01,
+    "odometer": 1079.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796128,
+    "eventType": "LOCATION",
+    "lat": 40.792776,
+    "lng": -73.905974,
+    "speed": 50.39,
+    "fuel": 96.0,
+    "odometer": 1080.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796158,
+    "eventType": "LOCATION",
+    "lat": 40.792976,
+    "lng": -73.905724,
+    "speed": 28.97,
+    "fuel": 95.99,
+    "odometer": 1080.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796188,
+    "eventType": "LOCATION",
+    "lat": 40.793176,
+    "lng": -73.905474,
+    "speed": 43.19,
+    "fuel": 95.98,
+    "odometer": 1080.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796218,
+    "eventType": "LOCATION",
+    "lat": 40.793376,
+    "lng": -73.905224,
+    "speed": 31.93,
+    "fuel": 95.97,
+    "odometer": 1080.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796248,
+    "eventType": "LOCATION",
+    "lat": 40.793576,
+    "lng": -73.904974,
+    "speed": 25.38,
+    "fuel": 95.96,
+    "odometer": 1080.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796278,
+    "eventType": "LOCATION",
+    "lat": 40.793776,
+    "lng": -73.904724,
+    "speed": 29.96,
+    "fuel": 95.95,
+    "odometer": 1081.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796308,
+    "eventType": "LOCATION",
+    "lat": 40.793976,
+    "lng": -73.904474,
+    "speed": 35.47,
+    "fuel": 95.94,
+    "odometer": 1081.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796338,
+    "eventType": "LOCATION",
+    "lat": 40.794176,
+    "lng": -73.904224,
+    "speed": 30.92,
+    "fuel": 95.93,
+    "odometer": 1081.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796368,
+    "eventType": "LOCATION",
+    "lat": 40.794376,
+    "lng": -73.903974,
+    "speed": 50.28,
+    "fuel": 95.92,
+    "odometer": 1081.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796398,
+    "eventType": "LOCATION",
+    "lat": 40.794576,
+    "lng": -73.903724,
+    "speed": 37.91,
+    "fuel": 95.91,
+    "odometer": 1081.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796428,
+    "eventType": "LOCATION",
+    "lat": 40.794776,
+    "lng": -73.903474,
+    "speed": 40.54,
+    "fuel": 95.9,
+    "odometer": 1082.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796458,
+    "eventType": "LOCATION",
+    "lat": 40.794976,
+    "lng": -73.903224,
+    "speed": 42.43,
+    "fuel": 95.89,
+    "odometer": 1082.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796488,
+    "eventType": "LOCATION",
+    "lat": 40.795176,
+    "lng": -73.902974,
+    "speed": 44.3,
+    "fuel": 95.88,
+    "odometer": 1082.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796518,
+    "eventType": "LOCATION",
+    "lat": 40.795376,
+    "lng": -73.902724,
+    "speed": 53.61,
+    "fuel": 95.87,
+    "odometer": 1082.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796548,
+    "eventType": "LOCATION",
+    "lat": 40.795576,
+    "lng": -73.902474,
+    "speed": 45.28,
+    "fuel": 95.86,
+    "odometer": 1082.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796578,
+    "eventType": "LOCATION",
+    "lat": 40.795776,
+    "lng": -73.902224,
+    "speed": 29.56,
+    "fuel": 95.85,
+    "odometer": 1083.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796608,
+    "eventType": "LOCATION",
+    "lat": 40.795976,
+    "lng": -73.901974,
+    "speed": 36.77,
+    "fuel": 95.84,
+    "odometer": 1083.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796638,
+    "eventType": "LOCATION",
+    "lat": 40.796176,
+    "lng": -73.901724,
+    "speed": 46.42,
+    "fuel": 95.83,
+    "odometer": 1083.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796668,
+    "eventType": "LOCATION",
+    "lat": 40.796376,
+    "lng": -73.901474,
+    "speed": 36.82,
+    "fuel": 95.82,
+    "odometer": 1083.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796698,
+    "eventType": "LOCATION",
+    "lat": 40.796576,
+    "lng": -73.901224,
+    "speed": 46.0,
+    "fuel": 95.81,
+    "odometer": 1083.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796728,
+    "eventType": "LOCATION",
+    "lat": 40.796776,
+    "lng": -73.900974,
+    "speed": 54.46,
+    "fuel": 95.8,
+    "odometer": 1084.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796758,
+    "eventType": "LOCATION",
+    "lat": 40.796976,
+    "lng": -73.900724,
+    "speed": 32.15,
+    "fuel": 95.79,
+    "odometer": 1084.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796788,
+    "eventType": "LOCATION",
+    "lat": 40.797176,
+    "lng": -73.900474,
+    "speed": 33.93,
+    "fuel": 95.78,
+    "odometer": 1084.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796818,
+    "eventType": "LOCATION",
+    "lat": 40.797376,
+    "lng": -73.900224,
+    "speed": 35.05,
+    "fuel": 95.77,
+    "odometer": 1084.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796848,
+    "eventType": "LOCATION",
+    "lat": 40.797576,
+    "lng": -73.899974,
+    "speed": 45.51,
+    "fuel": 95.76,
+    "odometer": 1084.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796878,
+    "eventType": "LOCATION",
+    "lat": 40.797776,
+    "lng": -73.899724,
+    "speed": 54.67,
+    "fuel": 95.75,
+    "odometer": 1085.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796908,
+    "eventType": "LOCATION",
+    "lat": 40.797976,
+    "lng": -73.899474,
+    "speed": 50.53,
+    "fuel": 95.74,
+    "odometer": 1085.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796938,
+    "eventType": "LOCATION",
+    "lat": 40.798176,
+    "lng": -73.899224,
+    "speed": 50.39,
+    "fuel": 95.73,
+    "odometer": 1085.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796968,
+    "eventType": "LOCATION",
+    "lat": 40.798376,
+    "lng": -73.898974,
+    "speed": 54.1,
+    "fuel": 95.72,
+    "odometer": 1085.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762796998,
+    "eventType": "LOCATION",
+    "lat": 40.798576,
+    "lng": -73.898724,
+    "speed": 54.94,
+    "fuel": 95.71,
+    "odometer": 1085.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797028,
+    "eventType": "LOCATION",
+    "lat": 40.798776,
+    "lng": -73.898474,
+    "speed": 42.88,
+    "fuel": 95.7,
+    "odometer": 1086.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797058,
+    "eventType": "LOCATION",
+    "lat": 40.798976,
+    "lng": -73.898224,
+    "speed": 43.35,
+    "fuel": 95.69,
+    "odometer": 1086.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797088,
+    "eventType": "LOCATION",
+    "lat": 40.799176,
+    "lng": -73.897974,
+    "speed": 45.78,
+    "fuel": 95.68,
+    "odometer": 1086.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797118,
+    "eventType": "LOCATION",
+    "lat": 40.799376,
+    "lng": -73.897724,
+    "speed": 41.62,
+    "fuel": 95.67,
+    "odometer": 1086.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797148,
+    "eventType": "LOCATION",
+    "lat": 40.799576,
+    "lng": -73.897474,
+    "speed": 33.99,
+    "fuel": 95.66,
+    "odometer": 1086.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797178,
+    "eventType": "LOCATION",
+    "lat": 40.799776,
+    "lng": -73.897224,
+    "speed": 35.77,
+    "fuel": 95.65,
+    "odometer": 1087.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797208,
+    "eventType": "LOCATION",
+    "lat": 40.799976,
+    "lng": -73.896974,
+    "speed": 36.52,
+    "fuel": 95.64,
+    "odometer": 1087.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797238,
+    "eventType": "LOCATION",
+    "lat": 40.800176,
+    "lng": -73.896724,
+    "speed": 32.92,
+    "fuel": 95.63,
+    "odometer": 1087.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797268,
+    "eventType": "LOCATION",
+    "lat": 40.800376,
+    "lng": -73.896474,
+    "speed": 28.45,
+    "fuel": 95.62,
+    "odometer": 1087.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797298,
+    "eventType": "LOCATION",
+    "lat": 40.800576,
+    "lng": -73.896224,
+    "speed": 30.61,
+    "fuel": 95.61,
+    "odometer": 1087.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797328,
+    "eventType": "LOCATION",
+    "lat": 40.800776,
+    "lng": -73.895974,
+    "speed": 38.0,
+    "fuel": 95.6,
+    "odometer": 1088.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797358,
+    "eventType": "LOCATION",
+    "lat": 40.800976,
+    "lng": -73.895724,
+    "speed": 25.02,
+    "fuel": 95.59,
+    "odometer": 1088.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797388,
+    "eventType": "LOCATION",
+    "lat": 40.801176,
+    "lng": -73.895474,
+    "speed": 32.38,
+    "fuel": 95.58,
+    "odometer": 1088.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797418,
+    "eventType": "LOCATION",
+    "lat": 40.801376,
+    "lng": -73.895224,
+    "speed": 29.91,
+    "fuel": 95.57,
+    "odometer": 1088.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797448,
+    "eventType": "LOCATION",
+    "lat": 40.801576,
+    "lng": -73.894974,
+    "speed": 44.93,
+    "fuel": 95.56,
+    "odometer": 1088.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797478,
+    "eventType": "LOCATION",
+    "lat": 40.801776,
+    "lng": -73.894724,
+    "speed": 32.23,
+    "fuel": 95.55,
+    "odometer": 1089.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797508,
+    "eventType": "LOCATION",
+    "lat": 40.801976,
+    "lng": -73.894474,
+    "speed": 42.45,
+    "fuel": 95.54,
+    "odometer": 1089.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797538,
+    "eventType": "LOCATION",
+    "lat": 40.802176,
+    "lng": -73.894224,
+    "speed": 35.65,
+    "fuel": 95.53,
+    "odometer": 1089.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797568,
+    "eventType": "LOCATION",
+    "lat": 40.802376,
+    "lng": -73.893974,
+    "speed": 27.33,
+    "fuel": 95.52,
+    "odometer": 1089.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797598,
+    "eventType": "LOCATION",
+    "lat": 40.802576,
+    "lng": -73.893724,
+    "speed": 40.21,
+    "fuel": 95.51,
+    "odometer": 1089.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797628,
+    "eventType": "LOCATION",
+    "lat": 40.802776,
+    "lng": -73.893474,
+    "speed": 34.07,
+    "fuel": 95.5,
+    "odometer": 1090.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797658,
+    "eventType": "LOCATION",
+    "lat": 40.802976,
+    "lng": -73.893224,
+    "speed": 40.3,
+    "fuel": 95.49,
+    "odometer": 1090.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797688,
+    "eventType": "LOCATION",
+    "lat": 40.803176,
+    "lng": -73.892974,
+    "speed": 54.46,
+    "fuel": 95.48,
+    "odometer": 1090.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797718,
+    "eventType": "LOCATION",
+    "lat": 40.803376,
+    "lng": -73.892724,
+    "speed": 26.37,
+    "fuel": 95.47,
+    "odometer": 1090.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797748,
+    "eventType": "LOCATION",
+    "lat": 40.803576,
+    "lng": -73.892474,
+    "speed": 40.71,
+    "fuel": 95.46,
+    "odometer": 1090.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797778,
+    "eventType": "LOCATION",
+    "lat": 40.803776,
+    "lng": -73.892224,
+    "speed": 26.08,
+    "fuel": 95.45,
+    "odometer": 1091.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797808,
+    "eventType": "LOCATION",
+    "lat": 40.803976,
+    "lng": -73.891974,
+    "speed": 38.64,
+    "fuel": 95.44,
+    "odometer": 1091.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797838,
+    "eventType": "LOCATION",
+    "lat": 40.804176,
+    "lng": -73.891724,
+    "speed": 41.35,
+    "fuel": 95.43,
+    "odometer": 1091.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797868,
+    "eventType": "LOCATION",
+    "lat": 40.804376,
+    "lng": -73.891474,
+    "speed": 34.37,
+    "fuel": 95.42,
+    "odometer": 1091.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797898,
+    "eventType": "LOCATION",
+    "lat": 40.804576,
+    "lng": -73.891224,
+    "speed": 50.51,
+    "fuel": 95.41,
+    "odometer": 1091.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797928,
+    "eventType": "LOCATION",
+    "lat": 40.804776,
+    "lng": -73.890974,
+    "speed": 39.19,
+    "fuel": 95.4,
+    "odometer": 1092.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797958,
+    "eventType": "LOCATION",
+    "lat": 40.804976,
+    "lng": -73.890724,
+    "speed": 47.43,
+    "fuel": 95.39,
+    "odometer": 1092.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762797988,
+    "eventType": "LOCATION",
+    "lat": 40.805176,
+    "lng": -73.890474,
+    "speed": 30.97,
+    "fuel": 95.38,
+    "odometer": 1092.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798018,
+    "eventType": "LOCATION",
+    "lat": 40.805376,
+    "lng": -73.890224,
+    "speed": 27.47,
+    "fuel": 95.37,
+    "odometer": 1092.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798048,
+    "eventType": "LOCATION",
+    "lat": 40.805576,
+    "lng": -73.889974,
+    "speed": 26.86,
+    "fuel": 95.36,
+    "odometer": 1092.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798078,
+    "eventType": "LOCATION",
+    "lat": 40.805776,
+    "lng": -73.889724,
+    "speed": 39.69,
+    "fuel": 95.35,
+    "odometer": 1093.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798108,
+    "eventType": "LOCATION",
+    "lat": 40.805976,
+    "lng": -73.889474,
+    "speed": 52.83,
+    "fuel": 95.34,
+    "odometer": 1093.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798138,
+    "eventType": "LOCATION",
+    "lat": 40.806176,
+    "lng": -73.889224,
+    "speed": 39.22,
+    "fuel": 95.33,
+    "odometer": 1093.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798168,
+    "eventType": "LOCATION",
+    "lat": 40.806376,
+    "lng": -73.888974,
+    "speed": 52.19,
+    "fuel": 95.32,
+    "odometer": 1093.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798198,
+    "eventType": "LOCATION",
+    "lat": 40.806576,
+    "lng": -73.888724,
+    "speed": 50.44,
+    "fuel": 95.31,
+    "odometer": 1093.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798228,
+    "eventType": "LOCATION",
+    "lat": 40.806776,
+    "lng": -73.888474,
+    "speed": 27.16,
+    "fuel": 95.3,
+    "odometer": 1094.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798258,
+    "eventType": "LOCATION",
+    "lat": 40.806976,
+    "lng": -73.888224,
+    "speed": 28.92,
+    "fuel": 95.29,
+    "odometer": 1094.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798288,
+    "eventType": "LOCATION",
+    "lat": 40.807176,
+    "lng": -73.887974,
+    "speed": 28.21,
+    "fuel": 95.28,
+    "odometer": 1094.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798318,
+    "eventType": "LOCATION",
+    "lat": 40.807376,
+    "lng": -73.887724,
+    "speed": 36.84,
+    "fuel": 95.27,
+    "odometer": 1094.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798348,
+    "eventType": "LOCATION",
+    "lat": 40.807576,
+    "lng": -73.887474,
+    "speed": 27.45,
+    "fuel": 95.26,
+    "odometer": 1094.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798378,
+    "eventType": "LOCATION",
+    "lat": 40.807776,
+    "lng": -73.887224,
+    "speed": 39.96,
+    "fuel": 95.25,
+    "odometer": 1095.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798408,
+    "eventType": "LOCATION",
+    "lat": 40.807976,
+    "lng": -73.886974,
+    "speed": 38.06,
+    "fuel": 95.24,
+    "odometer": 1095.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798438,
+    "eventType": "LOCATION",
+    "lat": 40.808176,
+    "lng": -73.886724,
+    "speed": 52.42,
+    "fuel": 95.23,
+    "odometer": 1095.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798468,
+    "eventType": "LOCATION",
+    "lat": 40.808376,
+    "lng": -73.886474,
+    "speed": 42.55,
+    "fuel": 95.22,
+    "odometer": 1095.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798498,
+    "eventType": "LOCATION",
+    "lat": 40.808576,
+    "lng": -73.886224,
+    "speed": 29.44,
+    "fuel": 95.21,
+    "odometer": 1095.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798528,
+    "eventType": "LOCATION",
+    "lat": 40.808776,
+    "lng": -73.885974,
+    "speed": 29.84,
+    "fuel": 95.2,
+    "odometer": 1096.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798558,
+    "eventType": "LOCATION",
+    "lat": 40.808976,
+    "lng": -73.885724,
+    "speed": 39.27,
+    "fuel": 95.19,
+    "odometer": 1096.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798588,
+    "eventType": "LOCATION",
+    "lat": 40.809176,
+    "lng": -73.885474,
+    "speed": 34.75,
+    "fuel": 95.18,
+    "odometer": 1096.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798618,
+    "eventType": "LOCATION",
+    "lat": 40.809376,
+    "lng": -73.885224,
+    "speed": 50.23,
+    "fuel": 95.17,
+    "odometer": 1096.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798648,
+    "eventType": "LOCATION",
+    "lat": 40.809576,
+    "lng": -73.884974,
+    "speed": 47.58,
+    "fuel": 95.16,
+    "odometer": 1096.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798678,
+    "eventType": "LOCATION",
+    "lat": 40.809776,
+    "lng": -73.884724,
+    "speed": 45.94,
+    "fuel": 95.15,
+    "odometer": 1097.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798708,
+    "eventType": "LOCATION",
+    "lat": 40.809976,
+    "lng": -73.884474,
+    "speed": 44.35,
+    "fuel": 95.14,
+    "odometer": 1097.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798738,
+    "eventType": "LOCATION",
+    "lat": 40.810176,
+    "lng": -73.884224,
+    "speed": 29.31,
+    "fuel": 95.13,
+    "odometer": 1097.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798768,
+    "eventType": "LOCATION",
+    "lat": 40.810376,
+    "lng": -73.883974,
+    "speed": 32.93,
+    "fuel": 95.12,
+    "odometer": 1097.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798798,
+    "eventType": "LOCATION",
+    "lat": 40.810576,
+    "lng": -73.883724,
+    "speed": 36.22,
+    "fuel": 95.11,
+    "odometer": 1097.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798828,
+    "eventType": "LOCATION",
+    "lat": 40.810776,
+    "lng": -73.883474,
+    "speed": 27.52,
+    "fuel": 95.1,
+    "odometer": 1098.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798858,
+    "eventType": "LOCATION",
+    "lat": 40.810976,
+    "lng": -73.883224,
+    "speed": 49.14,
+    "fuel": 95.09,
+    "odometer": 1098.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798888,
+    "eventType": "LOCATION",
+    "lat": 40.811176,
+    "lng": -73.882974,
+    "speed": 38.72,
+    "fuel": 95.08,
+    "odometer": 1098.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798918,
+    "eventType": "LOCATION",
+    "lat": 40.811376,
+    "lng": -73.882724,
+    "speed": 34.57,
+    "fuel": 95.07,
+    "odometer": 1098.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798948,
+    "eventType": "LOCATION",
+    "lat": 40.811576,
+    "lng": -73.882474,
+    "speed": 35.51,
+    "fuel": 95.06,
+    "odometer": 1098.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762798978,
+    "eventType": "LOCATION",
+    "lat": 40.811776,
+    "lng": -73.882224,
+    "speed": 27.2,
+    "fuel": 95.05,
+    "odometer": 1099.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799008,
+    "eventType": "LOCATION",
+    "lat": 40.811976,
+    "lng": -73.881974,
+    "speed": 46.64,
+    "fuel": 95.04,
+    "odometer": 1099.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799038,
+    "eventType": "LOCATION",
+    "lat": 40.812176,
+    "lng": -73.881724,
+    "speed": 40.21,
+    "fuel": 95.03,
+    "odometer": 1099.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799068,
+    "eventType": "LOCATION",
+    "lat": 40.812376,
+    "lng": -73.881474,
+    "speed": 33.67,
+    "fuel": 95.02,
+    "odometer": 1099.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799098,
+    "eventType": "LOCATION",
+    "lat": 40.812576,
+    "lng": -73.881224,
+    "speed": 29.99,
+    "fuel": 95.01,
+    "odometer": 1099.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799128,
+    "eventType": "LOCATION",
+    "lat": 40.812776,
+    "lng": -73.880974,
+    "speed": 54.55,
+    "fuel": 95.0,
+    "odometer": 1100.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799158,
+    "eventType": "LOCATION",
+    "lat": 40.812976,
+    "lng": -73.880724,
+    "speed": 48.86,
+    "fuel": 94.99,
+    "odometer": 1100.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799188,
+    "eventType": "LOCATION",
+    "lat": 40.813176,
+    "lng": -73.880474,
+    "speed": 48.17,
+    "fuel": 94.98,
+    "odometer": 1100.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799218,
+    "eventType": "LOCATION",
+    "lat": 40.813376,
+    "lng": -73.880224,
+    "speed": 52.48,
+    "fuel": 94.97,
+    "odometer": 1100.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799248,
+    "eventType": "LOCATION",
+    "lat": 40.813576,
+    "lng": -73.879974,
+    "speed": 52.79,
+    "fuel": 94.96,
+    "odometer": 1100.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799278,
+    "eventType": "LOCATION",
+    "lat": 40.813776,
+    "lng": -73.879724,
+    "speed": 30.15,
+    "fuel": 94.95,
+    "odometer": 1101.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799308,
+    "eventType": "LOCATION",
+    "lat": 40.813976,
+    "lng": -73.879474,
+    "speed": 39.44,
+    "fuel": 94.94,
+    "odometer": 1101.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799338,
+    "eventType": "LOCATION",
+    "lat": 40.814176,
+    "lng": -73.879224,
+    "speed": 43.69,
+    "fuel": 94.93,
+    "odometer": 1101.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799368,
+    "eventType": "LOCATION",
+    "lat": 40.814376,
+    "lng": -73.878974,
+    "speed": 28.49,
+    "fuel": 94.92,
+    "odometer": 1101.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799398,
+    "eventType": "LOCATION",
+    "lat": 40.814576,
+    "lng": -73.878724,
+    "speed": 30.66,
+    "fuel": 94.91,
+    "odometer": 1101.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799428,
+    "eventType": "LOCATION",
+    "lat": 40.814776,
+    "lng": -73.878474,
+    "speed": 31.02,
+    "fuel": 94.9,
+    "odometer": 1102.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799458,
+    "eventType": "LOCATION",
+    "lat": 40.814976,
+    "lng": -73.878224,
+    "speed": 39.6,
+    "fuel": 94.89,
+    "odometer": 1102.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799488,
+    "eventType": "LOCATION",
+    "lat": 40.815176,
+    "lng": -73.877974,
+    "speed": 27.64,
+    "fuel": 94.88,
+    "odometer": 1102.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799518,
+    "eventType": "LOCATION",
+    "lat": 40.815376,
+    "lng": -73.877724,
+    "speed": 27.39,
+    "fuel": 94.87,
+    "odometer": 1102.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799548,
+    "eventType": "LOCATION",
+    "lat": 40.815576,
+    "lng": -73.877474,
+    "speed": 53.83,
+    "fuel": 94.86,
+    "odometer": 1102.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799578,
+    "eventType": "LOCATION",
+    "lat": 40.815776,
+    "lng": -73.877224,
+    "speed": 25.71,
+    "fuel": 94.85,
+    "odometer": 1103.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799608,
+    "eventType": "LOCATION",
+    "lat": 40.815976,
+    "lng": -73.876974,
+    "speed": 30.9,
+    "fuel": 94.84,
+    "odometer": 1103.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799638,
+    "eventType": "LOCATION",
+    "lat": 40.816176,
+    "lng": -73.876724,
+    "speed": 29.74,
+    "fuel": 94.83,
+    "odometer": 1103.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799668,
+    "eventType": "LOCATION",
+    "lat": 40.816376,
+    "lng": -73.876474,
+    "speed": 50.46,
+    "fuel": 94.82,
+    "odometer": 1103.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799698,
+    "eventType": "LOCATION",
+    "lat": 40.816576,
+    "lng": -73.876224,
+    "speed": 43.84,
+    "fuel": 94.81,
+    "odometer": 1103.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799728,
+    "eventType": "LOCATION",
+    "lat": 40.816776,
+    "lng": -73.875974,
+    "speed": 34.33,
+    "fuel": 94.8,
+    "odometer": 1104.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799758,
+    "eventType": "LOCATION",
+    "lat": 40.816976,
+    "lng": -73.875724,
+    "speed": 26.73,
+    "fuel": 94.79,
+    "odometer": 1104.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799788,
+    "eventType": "LOCATION",
+    "lat": 40.817176,
+    "lng": -73.875474,
+    "speed": 38.05,
+    "fuel": 94.78,
+    "odometer": 1104.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799818,
+    "eventType": "LOCATION",
+    "lat": 40.817376,
+    "lng": -73.875224,
+    "speed": 46.8,
+    "fuel": 94.77,
+    "odometer": 1104.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799848,
+    "eventType": "LOCATION",
+    "lat": 40.817576,
+    "lng": -73.874974,
+    "speed": 30.56,
+    "fuel": 94.76,
+    "odometer": 1104.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799878,
+    "eventType": "LOCATION",
+    "lat": 40.817776,
+    "lng": -73.874724,
+    "speed": 51.35,
+    "fuel": 94.75,
+    "odometer": 1105.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799908,
+    "eventType": "LOCATION",
+    "lat": 40.817976,
+    "lng": -73.874474,
+    "speed": 37.59,
+    "fuel": 94.74,
+    "odometer": 1105.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799938,
+    "eventType": "LOCATION",
+    "lat": 40.818176,
+    "lng": -73.874224,
+    "speed": 47.39,
+    "fuel": 94.73,
+    "odometer": 1105.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799968,
+    "eventType": "LOCATION",
+    "lat": 40.818376,
+    "lng": -73.873974,
+    "speed": 26.56,
+    "fuel": 94.72,
+    "odometer": 1105.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762799998,
+    "eventType": "LOCATION",
+    "lat": 40.818576,
+    "lng": -73.873724,
+    "speed": 41.37,
+    "fuel": 94.71,
+    "odometer": 1105.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800028,
+    "eventType": "LOCATION",
+    "lat": 40.818776,
+    "lng": -73.873474,
+    "speed": 39.49,
+    "fuel": 94.7,
+    "odometer": 1106.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800058,
+    "eventType": "LOCATION",
+    "lat": 40.818976,
+    "lng": -73.873224,
+    "speed": 31.79,
+    "fuel": 94.69,
+    "odometer": 1106.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800088,
+    "eventType": "LOCATION",
+    "lat": 40.819176,
+    "lng": -73.872974,
+    "speed": 32.54,
+    "fuel": 94.68,
+    "odometer": 1106.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800118,
+    "eventType": "LOCATION",
+    "lat": 40.819376,
+    "lng": -73.872724,
+    "speed": 25.1,
+    "fuel": 94.67,
+    "odometer": 1106.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800148,
+    "eventType": "LOCATION",
+    "lat": 40.819576,
+    "lng": -73.872474,
+    "speed": 41.3,
+    "fuel": 94.66,
+    "odometer": 1106.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800178,
+    "eventType": "LOCATION",
+    "lat": 40.819776,
+    "lng": -73.872224,
+    "speed": 30.25,
+    "fuel": 94.65,
+    "odometer": 1107.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800208,
+    "eventType": "LOCATION",
+    "lat": 40.819976,
+    "lng": -73.871974,
+    "speed": 38.65,
+    "fuel": 94.64,
+    "odometer": 1107.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800238,
+    "eventType": "LOCATION",
+    "lat": 40.820176,
+    "lng": -73.871724,
+    "speed": 53.09,
+    "fuel": 94.63,
+    "odometer": 1107.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800268,
+    "eventType": "LOCATION",
+    "lat": 40.820376,
+    "lng": -73.871474,
+    "speed": 41.57,
+    "fuel": 94.62,
+    "odometer": 1107.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800298,
+    "eventType": "LOCATION",
+    "lat": 40.820576,
+    "lng": -73.871224,
+    "speed": 28.01,
+    "fuel": 94.61,
+    "odometer": 1107.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800328,
+    "eventType": "LOCATION",
+    "lat": 40.820776,
+    "lng": -73.870974,
+    "speed": 37.61,
+    "fuel": 94.6,
+    "odometer": 1108.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800358,
+    "eventType": "LOCATION",
+    "lat": 40.820976,
+    "lng": -73.870724,
+    "speed": 27.65,
+    "fuel": 94.59,
+    "odometer": 1108.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800388,
+    "eventType": "LOCATION",
+    "lat": 40.821176,
+    "lng": -73.870474,
+    "speed": 52.34,
+    "fuel": 94.58,
+    "odometer": 1108.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800418,
+    "eventType": "LOCATION",
+    "lat": 40.821376,
+    "lng": -73.870224,
+    "speed": 50.47,
+    "fuel": 94.57,
+    "odometer": 1108.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800448,
+    "eventType": "LOCATION",
+    "lat": 40.821576,
+    "lng": -73.869974,
+    "speed": 42.09,
+    "fuel": 94.56,
+    "odometer": 1108.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800478,
+    "eventType": "LOCATION",
+    "lat": 40.821776,
+    "lng": -73.869724,
+    "speed": 33.96,
+    "fuel": 94.55,
+    "odometer": 1109.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800508,
+    "eventType": "LOCATION",
+    "lat": 40.821976,
+    "lng": -73.869474,
+    "speed": 25.06,
+    "fuel": 94.54,
+    "odometer": 1109.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800538,
+    "eventType": "LOCATION",
+    "lat": 40.822176,
+    "lng": -73.869224,
+    "speed": 31.9,
+    "fuel": 94.53,
+    "odometer": 1109.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800568,
+    "eventType": "LOCATION",
+    "lat": 40.822376,
+    "lng": -73.868974,
+    "speed": 31.14,
+    "fuel": 94.52,
+    "odometer": 1109.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800598,
+    "eventType": "LOCATION",
+    "lat": 40.822576,
+    "lng": -73.868724,
+    "speed": 28.06,
+    "fuel": 94.51,
+    "odometer": 1109.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800628,
+    "eventType": "LOCATION",
+    "lat": 40.822776,
+    "lng": -73.868474,
+    "speed": 42.83,
+    "fuel": 94.5,
+    "odometer": 1110.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800658,
+    "eventType": "LOCATION",
+    "lat": 40.822976,
+    "lng": -73.868224,
+    "speed": 41.79,
+    "fuel": 94.49,
+    "odometer": 1110.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800688,
+    "eventType": "LOCATION",
+    "lat": 40.823176,
+    "lng": -73.867974,
+    "speed": 43.14,
+    "fuel": 94.48,
+    "odometer": 1110.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800718,
+    "eventType": "LOCATION",
+    "lat": 40.823376,
+    "lng": -73.867724,
+    "speed": 41.91,
+    "fuel": 94.47,
+    "odometer": 1110.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800748,
+    "eventType": "LOCATION",
+    "lat": 40.823576,
+    "lng": -73.867474,
+    "speed": 49.26,
+    "fuel": 94.46,
+    "odometer": 1110.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800778,
+    "eventType": "LOCATION",
+    "lat": 40.823776,
+    "lng": -73.867224,
+    "speed": 38.34,
+    "fuel": 94.45,
+    "odometer": 1111.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800808,
+    "eventType": "LOCATION",
+    "lat": 40.823976,
+    "lng": -73.866974,
+    "speed": 50.64,
+    "fuel": 94.44,
+    "odometer": 1111.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800838,
+    "eventType": "LOCATION",
+    "lat": 40.824176,
+    "lng": -73.866724,
+    "speed": 49.81,
+    "fuel": 94.43,
+    "odometer": 1111.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800868,
+    "eventType": "LOCATION",
+    "lat": 40.824376,
+    "lng": -73.866474,
+    "speed": 30.55,
+    "fuel": 94.42,
+    "odometer": 1111.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800898,
+    "eventType": "LOCATION",
+    "lat": 40.824576,
+    "lng": -73.866224,
+    "speed": 33.79,
+    "fuel": 94.41,
+    "odometer": 1111.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800928,
+    "eventType": "LOCATION",
+    "lat": 40.824776,
+    "lng": -73.865974,
+    "speed": 32.19,
+    "fuel": 94.4,
+    "odometer": 1112.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800958,
+    "eventType": "LOCATION",
+    "lat": 40.824976,
+    "lng": -73.865724,
+    "speed": 45.18,
+    "fuel": 94.39,
+    "odometer": 1112.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762800988,
+    "eventType": "LOCATION",
+    "lat": 40.825176,
+    "lng": -73.865474,
+    "speed": 36.34,
+    "fuel": 94.38,
+    "odometer": 1112.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801018,
+    "eventType": "LOCATION",
+    "lat": 40.825376,
+    "lng": -73.865224,
+    "speed": 45.97,
+    "fuel": 94.37,
+    "odometer": 1112.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801048,
+    "eventType": "LOCATION",
+    "lat": 40.825576,
+    "lng": -73.864974,
+    "speed": 42.26,
+    "fuel": 94.36,
+    "odometer": 1112.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801078,
+    "eventType": "LOCATION",
+    "lat": 40.825776,
+    "lng": -73.864724,
+    "speed": 46.45,
+    "fuel": 94.35,
+    "odometer": 1113.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801108,
+    "eventType": "LOCATION",
+    "lat": 40.825976,
+    "lng": -73.864474,
+    "speed": 32.36,
+    "fuel": 94.34,
+    "odometer": 1113.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801138,
+    "eventType": "LOCATION",
+    "lat": 40.826176,
+    "lng": -73.864224,
+    "speed": 25.44,
+    "fuel": 94.33,
+    "odometer": 1113.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801168,
+    "eventType": "LOCATION",
+    "lat": 40.826376,
+    "lng": -73.863974,
+    "speed": 42.72,
+    "fuel": 94.32,
+    "odometer": 1113.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801198,
+    "eventType": "LOCATION",
+    "lat": 40.826576,
+    "lng": -73.863724,
+    "speed": 51.91,
+    "fuel": 94.31,
+    "odometer": 1113.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801228,
+    "eventType": "LOCATION",
+    "lat": 40.826776,
+    "lng": -73.863474,
+    "speed": 50.11,
+    "fuel": 94.3,
+    "odometer": 1114.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801258,
+    "eventType": "LOCATION",
+    "lat": 40.826976,
+    "lng": -73.863224,
+    "speed": 37.84,
+    "fuel": 94.29,
+    "odometer": 1114.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801288,
+    "eventType": "LOCATION",
+    "lat": 40.827176,
+    "lng": -73.862974,
+    "speed": 37.06,
+    "fuel": 94.28,
+    "odometer": 1114.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801318,
+    "eventType": "LOCATION",
+    "lat": 40.827376,
+    "lng": -73.862724,
+    "speed": 26.92,
+    "fuel": 94.27,
+    "odometer": 1114.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801348,
+    "eventType": "LOCATION",
+    "lat": 40.827576,
+    "lng": -73.862474,
+    "speed": 53.8,
+    "fuel": 94.26,
+    "odometer": 1114.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801378,
+    "eventType": "LOCATION",
+    "lat": 40.827776,
+    "lng": -73.862224,
+    "speed": 48.42,
+    "fuel": 94.25,
+    "odometer": 1115.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801408,
+    "eventType": "LOCATION",
+    "lat": 40.827976,
+    "lng": -73.861974,
+    "speed": 47.28,
+    "fuel": 94.24,
+    "odometer": 1115.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801438,
+    "eventType": "LOCATION",
+    "lat": 40.828176,
+    "lng": -73.861724,
+    "speed": 37.31,
+    "fuel": 94.23,
+    "odometer": 1115.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801468,
+    "eventType": "LOCATION",
+    "lat": 40.828376,
+    "lng": -73.861474,
+    "speed": 34.53,
+    "fuel": 94.22,
+    "odometer": 1115.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801498,
+    "eventType": "LOCATION",
+    "lat": 40.828576,
+    "lng": -73.861224,
+    "speed": 40.98,
+    "fuel": 94.21,
+    "odometer": 1115.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801528,
+    "eventType": "LOCATION",
+    "lat": 40.828776,
+    "lng": -73.860974,
+    "speed": 43.31,
+    "fuel": 94.2,
+    "odometer": 1116.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801558,
+    "eventType": "LOCATION",
+    "lat": 40.828976,
+    "lng": -73.860724,
+    "speed": 52.73,
+    "fuel": 94.19,
+    "odometer": 1116.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801588,
+    "eventType": "LOCATION",
+    "lat": 40.829176,
+    "lng": -73.860474,
+    "speed": 35.8,
+    "fuel": 94.18,
+    "odometer": 1116.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801618,
+    "eventType": "LOCATION",
+    "lat": 40.829376,
+    "lng": -73.860224,
+    "speed": 51.02,
+    "fuel": 94.17,
+    "odometer": 1116.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801648,
+    "eventType": "LOCATION",
+    "lat": 40.829576,
+    "lng": -73.859974,
+    "speed": 43.45,
+    "fuel": 94.16,
+    "odometer": 1116.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801678,
+    "eventType": "LOCATION",
+    "lat": 40.829776,
+    "lng": -73.859724,
+    "speed": 54.53,
+    "fuel": 94.15,
+    "odometer": 1117.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801708,
+    "eventType": "LOCATION",
+    "lat": 40.829976,
+    "lng": -73.859474,
+    "speed": 26.0,
+    "fuel": 94.14,
+    "odometer": 1117.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801738,
+    "eventType": "LOCATION",
+    "lat": 40.830176,
+    "lng": -73.859224,
+    "speed": 50.86,
+    "fuel": 94.13,
+    "odometer": 1117.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801768,
+    "eventType": "LOCATION",
+    "lat": 40.830376,
+    "lng": -73.858974,
+    "speed": 31.64,
+    "fuel": 94.12,
+    "odometer": 1117.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801798,
+    "eventType": "LOCATION",
+    "lat": 40.830576,
+    "lng": -73.858724,
+    "speed": 36.92,
+    "fuel": 94.11,
+    "odometer": 1117.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801828,
+    "eventType": "LOCATION",
+    "lat": 40.830776,
+    "lng": -73.858474,
+    "speed": 48.71,
+    "fuel": 94.1,
+    "odometer": 1118.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801858,
+    "eventType": "LOCATION",
+    "lat": 40.830976,
+    "lng": -73.858224,
+    "speed": 26.3,
+    "fuel": 94.09,
+    "odometer": 1118.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801888,
+    "eventType": "LOCATION",
+    "lat": 40.831176,
+    "lng": -73.857974,
+    "speed": 49.14,
+    "fuel": 94.08,
+    "odometer": 1118.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801918,
+    "eventType": "LOCATION",
+    "lat": 40.831376,
+    "lng": -73.857724,
+    "speed": 34.3,
+    "fuel": 94.07,
+    "odometer": 1118.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801948,
+    "eventType": "LOCATION",
+    "lat": 40.831576,
+    "lng": -73.857474,
+    "speed": 50.05,
+    "fuel": 94.06,
+    "odometer": 1118.8
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762801978,
+    "eventType": "LOCATION",
+    "lat": 40.831776,
+    "lng": -73.857224,
+    "speed": 31.95,
+    "fuel": 94.05,
+    "odometer": 1119.0
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762802008,
+    "eventType": "LOCATION",
+    "lat": 40.831976,
+    "lng": -73.856974,
+    "speed": 27.83,
+    "fuel": 94.04,
+    "odometer": 1119.2
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762802038,
+    "eventType": "LOCATION",
+    "lat": 40.832176,
+    "lng": -73.856724,
+    "speed": 50.18,
+    "fuel": 94.03,
+    "odometer": 1119.4
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762802068,
+    "eventType": "LOCATION",
+    "lat": 40.832376,
+    "lng": -73.856474,
+    "speed": 40.52,
+    "fuel": 94.02,
+    "odometer": 1119.6
+  },
+  {
+    "tripId": "urban_dense_delivery",
+    "timestamp": 1762802098,
+    "eventType": "LOCATION",
+    "lat": 40.832576,
+    "lng": -73.856224,
+    "speed": 39.63,
+    "fuel": 94.01,
+    "odometer": 1119.8
+  }
+]

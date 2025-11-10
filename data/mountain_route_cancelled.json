@@ -1,0 +1,1202 @@
+[
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784128,
+    "eventType": "LOCATION",
+    "lat": 39.739236,
+    "lng": -104.990251,
+    "speed": 34.29,
+    "fuel": 100.0,
+    "odometer": 1000.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784158,
+    "eventType": "LOCATION",
+    "lat": 39.740036,
+    "lng": -104.990851,
+    "speed": 29.6,
+    "fuel": 99.99,
+    "odometer": 1000.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784188,
+    "eventType": "LOCATION",
+    "lat": 39.740836,
+    "lng": -104.991451,
+    "speed": 29.5,
+    "fuel": 99.98,
+    "odometer": 1000.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784218,
+    "eventType": "LOCATION",
+    "lat": 39.741636,
+    "lng": -104.992051,
+    "speed": 36.03,
+    "fuel": 99.97,
+    "odometer": 1000.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784248,
+    "eventType": "LOCATION",
+    "lat": 39.742436,
+    "lng": -104.992651,
+    "speed": 49.77,
+    "fuel": 99.96,
+    "odometer": 1000.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784278,
+    "eventType": "LOCATION",
+    "lat": 39.743236,
+    "lng": -104.993251,
+    "speed": 29.8,
+    "fuel": 99.95,
+    "odometer": 1001.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784308,
+    "eventType": "LOCATION",
+    "lat": 39.744036,
+    "lng": -104.993851,
+    "speed": 51.91,
+    "fuel": 99.94,
+    "odometer": 1001.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784338,
+    "eventType": "LOCATION",
+    "lat": 39.744836,
+    "lng": -104.994451,
+    "speed": 26.52,
+    "fuel": 99.93,
+    "odometer": 1001.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784368,
+    "eventType": "LOCATION",
+    "lat": 39.745636,
+    "lng": -104.995051,
+    "speed": 25.75,
+    "fuel": 99.92,
+    "odometer": 1001.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784398,
+    "eventType": "LOCATION",
+    "lat": 39.746436,
+    "lng": -104.995651,
+    "speed": 31.29,
+    "fuel": 99.91,
+    "odometer": 1001.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784428,
+    "eventType": "LOCATION",
+    "lat": 39.747236,
+    "lng": -104.996251,
+    "speed": 42.42,
+    "fuel": 99.9,
+    "odometer": 1002.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784458,
+    "eventType": "LOCATION",
+    "lat": 39.748036,
+    "lng": -104.996851,
+    "speed": 44.8,
+    "fuel": 99.89,
+    "odometer": 1002.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784488,
+    "eventType": "LOCATION",
+    "lat": 39.748836,
+    "lng": -104.997451,
+    "speed": 42.74,
+    "fuel": 99.88,
+    "odometer": 1002.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784518,
+    "eventType": "LOCATION",
+    "lat": 39.749636,
+    "lng": -104.998051,
+    "speed": 51.51,
+    "fuel": 99.87,
+    "odometer": 1002.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784548,
+    "eventType": "LOCATION",
+    "lat": 39.750436,
+    "lng": -104.998651,
+    "speed": 53.26,
+    "fuel": 99.86,
+    "odometer": 1002.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784578,
+    "eventType": "LOCATION",
+    "lat": 39.751236,
+    "lng": -104.999251,
+    "speed": 25.55,
+    "fuel": 99.85,
+    "odometer": 1003.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784608,
+    "eventType": "LOCATION",
+    "lat": 39.752036,
+    "lng": -104.999851,
+    "speed": 43.32,
+    "fuel": 99.84,
+    "odometer": 1003.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784638,
+    "eventType": "LOCATION",
+    "lat": 39.752836,
+    "lng": -105.000451,
+    "speed": 46.1,
+    "fuel": 99.83,
+    "odometer": 1003.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784668,
+    "eventType": "LOCATION",
+    "lat": 39.753636,
+    "lng": -105.001051,
+    "speed": 41.42,
+    "fuel": 99.82,
+    "odometer": 1003.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784698,
+    "eventType": "LOCATION",
+    "lat": 39.754436,
+    "lng": -105.001651,
+    "speed": 39.92,
+    "fuel": 99.81,
+    "odometer": 1003.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784728,
+    "eventType": "LOCATION",
+    "lat": 39.755236,
+    "lng": -105.002251,
+    "speed": 35.25,
+    "fuel": 99.8,
+    "odometer": 1004.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784758,
+    "eventType": "LOCATION",
+    "lat": 39.756036,
+    "lng": -105.002851,
+    "speed": 27.86,
+    "fuel": 99.79,
+    "odometer": 1004.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784788,
+    "eventType": "LOCATION",
+    "lat": 39.756836,
+    "lng": -105.003451,
+    "speed": 33.39,
+    "fuel": 99.78,
+    "odometer": 1004.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784818,
+    "eventType": "LOCATION",
+    "lat": 39.757636,
+    "lng": -105.004051,
+    "speed": 32.47,
+    "fuel": 99.77,
+    "odometer": 1004.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784848,
+    "eventType": "LOCATION",
+    "lat": 39.758436,
+    "lng": -105.004651,
+    "speed": 37.25,
+    "fuel": 99.76,
+    "odometer": 1004.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784878,
+    "eventType": "LOCATION",
+    "lat": 39.759236,
+    "lng": -105.005251,
+    "speed": 54.04,
+    "fuel": 99.75,
+    "odometer": 1005.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784908,
+    "eventType": "LOCATION",
+    "lat": 39.760036,
+    "lng": -105.005851,
+    "speed": 36.45,
+    "fuel": 99.74,
+    "odometer": 1005.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784938,
+    "eventType": "LOCATION",
+    "lat": 39.760836,
+    "lng": -105.006451,
+    "speed": 49.32,
+    "fuel": 99.73,
+    "odometer": 1005.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784968,
+    "eventType": "LOCATION",
+    "lat": 39.761636,
+    "lng": -105.007051,
+    "speed": 51.51,
+    "fuel": 99.72,
+    "odometer": 1005.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762784998,
+    "eventType": "LOCATION",
+    "lat": 39.762436,
+    "lng": -105.007651,
+    "speed": 26.86,
+    "fuel": 99.71,
+    "odometer": 1005.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785028,
+    "eventType": "LOCATION",
+    "lat": 39.763236,
+    "lng": -105.008251,
+    "speed": 29.22,
+    "fuel": 99.7,
+    "odometer": 1006.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785058,
+    "eventType": "LOCATION",
+    "lat": 39.764036,
+    "lng": -105.008851,
+    "speed": 44.47,
+    "fuel": 99.69,
+    "odometer": 1006.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785088,
+    "eventType": "LOCATION",
+    "lat": 39.764836,
+    "lng": -105.009451,
+    "speed": 30.25,
+    "fuel": 99.68,
+    "odometer": 1006.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785118,
+    "eventType": "LOCATION",
+    "lat": 39.765636,
+    "lng": -105.010051,
+    "speed": 26.85,
+    "fuel": 99.67,
+    "odometer": 1006.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785148,
+    "eventType": "LOCATION",
+    "lat": 39.766436,
+    "lng": -105.010651,
+    "speed": 39.35,
+    "fuel": 99.66,
+    "odometer": 1006.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785178,
+    "eventType": "LOCATION",
+    "lat": 39.767236,
+    "lng": -105.011251,
+    "speed": 38.95,
+    "fuel": 99.65,
+    "odometer": 1007.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785208,
+    "eventType": "LOCATION",
+    "lat": 39.768036,
+    "lng": -105.011851,
+    "speed": 29.97,
+    "fuel": 99.64,
+    "odometer": 1007.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785238,
+    "eventType": "LOCATION",
+    "lat": 39.768836,
+    "lng": -105.012451,
+    "speed": 42.78,
+    "fuel": 99.63,
+    "odometer": 1007.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785268,
+    "eventType": "LOCATION",
+    "lat": 39.769636,
+    "lng": -105.013051,
+    "speed": 29.75,
+    "fuel": 99.62,
+    "odometer": 1007.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785298,
+    "eventType": "LOCATION",
+    "lat": 39.770436,
+    "lng": -105.013651,
+    "speed": 45.9,
+    "fuel": 99.61,
+    "odometer": 1007.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785328,
+    "eventType": "LOCATION",
+    "lat": 39.771236,
+    "lng": -105.014251,
+    "speed": 30.61,
+    "fuel": 99.6,
+    "odometer": 1008.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785358,
+    "eventType": "LOCATION",
+    "lat": 39.772036,
+    "lng": -105.014851,
+    "speed": 25.24,
+    "fuel": 99.59,
+    "odometer": 1008.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785388,
+    "eventType": "LOCATION",
+    "lat": 39.772836,
+    "lng": -105.015451,
+    "speed": 37.91,
+    "fuel": 99.58,
+    "odometer": 1008.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785418,
+    "eventType": "LOCATION",
+    "lat": 39.773636,
+    "lng": -105.016051,
+    "speed": 37.13,
+    "fuel": 99.57,
+    "odometer": 1008.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785448,
+    "eventType": "LOCATION",
+    "lat": 39.774436,
+    "lng": -105.016651,
+    "speed": 37.11,
+    "fuel": 99.56,
+    "odometer": 1008.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785478,
+    "eventType": "LOCATION",
+    "lat": 39.775236,
+    "lng": -105.017251,
+    "speed": 27.53,
+    "fuel": 99.55,
+    "odometer": 1009.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785508,
+    "eventType": "LOCATION",
+    "lat": 39.776036,
+    "lng": -105.017851,
+    "speed": 43.05,
+    "fuel": 99.54,
+    "odometer": 1009.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785538,
+    "eventType": "LOCATION",
+    "lat": 39.776836,
+    "lng": -105.018451,
+    "speed": 34.67,
+    "fuel": 99.53,
+    "odometer": 1009.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785568,
+    "eventType": "LOCATION",
+    "lat": 39.777636,
+    "lng": -105.019051,
+    "speed": 42.05,
+    "fuel": 99.52,
+    "odometer": 1009.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785598,
+    "eventType": "LOCATION",
+    "lat": 39.778436,
+    "lng": -105.019651,
+    "speed": 31.38,
+    "fuel": 99.51,
+    "odometer": 1009.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785628,
+    "eventType": "LOCATION",
+    "lat": 39.779236,
+    "lng": -105.020251,
+    "speed": 51.65,
+    "fuel": 99.5,
+    "odometer": 1010.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785658,
+    "eventType": "LOCATION",
+    "lat": 39.780036,
+    "lng": -105.020851,
+    "speed": 28.04,
+    "fuel": 99.49,
+    "odometer": 1010.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785688,
+    "eventType": "LOCATION",
+    "lat": 39.780836,
+    "lng": -105.021451,
+    "speed": 35.98,
+    "fuel": 99.48,
+    "odometer": 1010.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785718,
+    "eventType": "LOCATION",
+    "lat": 39.781636,
+    "lng": -105.022051,
+    "speed": 37.01,
+    "fuel": 99.47,
+    "odometer": 1010.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785748,
+    "eventType": "LOCATION",
+    "lat": 39.782436,
+    "lng": -105.022651,
+    "speed": 48.78,
+    "fuel": 99.46,
+    "odometer": 1010.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785778,
+    "eventType": "LOCATION",
+    "lat": 39.783236,
+    "lng": -105.023251,
+    "speed": 40.41,
+    "fuel": 99.45,
+    "odometer": 1011.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785808,
+    "eventType": "LOCATION",
+    "lat": 39.784036,
+    "lng": -105.023851,
+    "speed": 48.61,
+    "fuel": 99.44,
+    "odometer": 1011.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785838,
+    "eventType": "LOCATION",
+    "lat": 39.784836,
+    "lng": -105.024451,
+    "speed": 28.47,
+    "fuel": 99.43,
+    "odometer": 1011.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785868,
+    "eventType": "LOCATION",
+    "lat": 39.785636,
+    "lng": -105.025051,
+    "speed": 48.28,
+    "fuel": 99.42,
+    "odometer": 1011.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785898,
+    "eventType": "LOCATION",
+    "lat": 39.786436,
+    "lng": -105.025651,
+    "speed": 50.86,
+    "fuel": 99.41,
+    "odometer": 1011.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785928,
+    "eventType": "LOCATION",
+    "lat": 39.787236,
+    "lng": -105.026251,
+    "speed": 54.15,
+    "fuel": 99.4,
+    "odometer": 1012.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785958,
+    "eventType": "LOCATION",
+    "lat": 39.788036,
+    "lng": -105.026851,
+    "speed": 43.67,
+    "fuel": 99.39,
+    "odometer": 1012.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762785988,
+    "eventType": "LOCATION",
+    "lat": 39.788836,
+    "lng": -105.027451,
+    "speed": 32.98,
+    "fuel": 99.38,
+    "odometer": 1012.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786018,
+    "eventType": "LOCATION",
+    "lat": 39.789636,
+    "lng": -105.028051,
+    "speed": 32.08,
+    "fuel": 99.37,
+    "odometer": 1012.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786048,
+    "eventType": "LOCATION",
+    "lat": 39.790436,
+    "lng": -105.028651,
+    "speed": 25.08,
+    "fuel": 99.36,
+    "odometer": 1012.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786078,
+    "eventType": "LOCATION",
+    "lat": 39.791236,
+    "lng": -105.029251,
+    "speed": 32.68,
+    "fuel": 99.35,
+    "odometer": 1013.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786108,
+    "eventType": "LOCATION",
+    "lat": 39.792036,
+    "lng": -105.029851,
+    "speed": 33.24,
+    "fuel": 99.34,
+    "odometer": 1013.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786138,
+    "eventType": "LOCATION",
+    "lat": 39.792836,
+    "lng": -105.030451,
+    "speed": 29.04,
+    "fuel": 99.33,
+    "odometer": 1013.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786168,
+    "eventType": "LOCATION",
+    "lat": 39.793636,
+    "lng": -105.031051,
+    "speed": 25.05,
+    "fuel": 99.32,
+    "odometer": 1013.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786198,
+    "eventType": "LOCATION",
+    "lat": 39.794436,
+    "lng": -105.031651,
+    "speed": 48.24,
+    "fuel": 99.31,
+    "odometer": 1013.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786228,
+    "eventType": "LOCATION",
+    "lat": 39.795236,
+    "lng": -105.032251,
+    "speed": 35.04,
+    "fuel": 99.3,
+    "odometer": 1014.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786258,
+    "eventType": "LOCATION",
+    "lat": 39.796036,
+    "lng": -105.032851,
+    "speed": 50.41,
+    "fuel": 99.29,
+    "odometer": 1014.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786288,
+    "eventType": "LOCATION",
+    "lat": 39.796836,
+    "lng": -105.033451,
+    "speed": 44.03,
+    "fuel": 99.28,
+    "odometer": 1014.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786318,
+    "eventType": "LOCATION",
+    "lat": 39.797636,
+    "lng": -105.034051,
+    "speed": 45.47,
+    "fuel": 99.27,
+    "odometer": 1014.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786348,
+    "eventType": "LOCATION",
+    "lat": 39.798436,
+    "lng": -105.034651,
+    "speed": 50.02,
+    "fuel": 99.26,
+    "odometer": 1014.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786378,
+    "eventType": "LOCATION",
+    "lat": 39.799236,
+    "lng": -105.035251,
+    "speed": 33.66,
+    "fuel": 99.25,
+    "odometer": 1015.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786408,
+    "eventType": "LOCATION",
+    "lat": 39.800036,
+    "lng": -105.035851,
+    "speed": 31.92,
+    "fuel": 99.24,
+    "odometer": 1015.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786438,
+    "eventType": "LOCATION",
+    "lat": 39.800836,
+    "lng": -105.036451,
+    "speed": 29.46,
+    "fuel": 99.23,
+    "odometer": 1015.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786468,
+    "eventType": "LOCATION",
+    "lat": 39.801636,
+    "lng": -105.037051,
+    "speed": 29.7,
+    "fuel": 99.22,
+    "odometer": 1015.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786498,
+    "eventType": "LOCATION",
+    "lat": 39.802436,
+    "lng": -105.037651,
+    "speed": 25.51,
+    "fuel": 99.21,
+    "odometer": 1015.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786528,
+    "eventType": "LOCATION",
+    "lat": 39.803236,
+    "lng": -105.038251,
+    "speed": 33.94,
+    "fuel": 99.2,
+    "odometer": 1016.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786558,
+    "eventType": "LOCATION",
+    "lat": 39.804036,
+    "lng": -105.038851,
+    "speed": 31.05,
+    "fuel": 99.19,
+    "odometer": 1016.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786588,
+    "eventType": "LOCATION",
+    "lat": 39.804836,
+    "lng": -105.039451,
+    "speed": 25.96,
+    "fuel": 99.18,
+    "odometer": 1016.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786618,
+    "eventType": "LOCATION",
+    "lat": 39.805636,
+    "lng": -105.040051,
+    "speed": 33.55,
+    "fuel": 99.17,
+    "odometer": 1016.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786648,
+    "eventType": "LOCATION",
+    "lat": 39.806436,
+    "lng": -105.040651,
+    "speed": 51.36,
+    "fuel": 99.16,
+    "odometer": 1016.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786678,
+    "eventType": "LOCATION",
+    "lat": 39.807236,
+    "lng": -105.041251,
+    "speed": 39.33,
+    "fuel": 99.15,
+    "odometer": 1017.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786708,
+    "eventType": "LOCATION",
+    "lat": 39.808036,
+    "lng": -105.041851,
+    "speed": 34.88,
+    "fuel": 99.14,
+    "odometer": 1017.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786738,
+    "eventType": "LOCATION",
+    "lat": 39.808836,
+    "lng": -105.042451,
+    "speed": 36.49,
+    "fuel": 99.13,
+    "odometer": 1017.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786768,
+    "eventType": "LOCATION",
+    "lat": 39.809636,
+    "lng": -105.043051,
+    "speed": 36.09,
+    "fuel": 99.12,
+    "odometer": 1017.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786798,
+    "eventType": "LOCATION",
+    "lat": 39.810436,
+    "lng": -105.043651,
+    "speed": 44.32,
+    "fuel": 99.11,
+    "odometer": 1017.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786828,
+    "eventType": "LOCATION",
+    "lat": 39.811236,
+    "lng": -105.044251,
+    "speed": 52.58,
+    "fuel": 99.1,
+    "odometer": 1018.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786858,
+    "eventType": "LOCATION",
+    "lat": 39.812036,
+    "lng": -105.044851,
+    "speed": 28.7,
+    "fuel": 99.09,
+    "odometer": 1018.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786888,
+    "eventType": "LOCATION",
+    "lat": 39.812836,
+    "lng": -105.045451,
+    "speed": 25.21,
+    "fuel": 99.08,
+    "odometer": 1018.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786918,
+    "eventType": "LOCATION",
+    "lat": 39.813636,
+    "lng": -105.046051,
+    "speed": 54.73,
+    "fuel": 99.07,
+    "odometer": 1018.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786948,
+    "eventType": "LOCATION",
+    "lat": 39.814436,
+    "lng": -105.046651,
+    "speed": 43.29,
+    "fuel": 99.06,
+    "odometer": 1018.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762786978,
+    "eventType": "LOCATION",
+    "lat": 39.815236,
+    "lng": -105.047251,
+    "speed": 54.2,
+    "fuel": 99.05,
+    "odometer": 1019.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787008,
+    "eventType": "LOCATION",
+    "lat": 39.816036,
+    "lng": -105.047851,
+    "speed": 31.29,
+    "fuel": 99.04,
+    "odometer": 1019.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787038,
+    "eventType": "LOCATION",
+    "lat": 39.816836,
+    "lng": -105.048451,
+    "speed": 29.59,
+    "fuel": 99.03,
+    "odometer": 1019.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787068,
+    "eventType": "LOCATION",
+    "lat": 39.817636,
+    "lng": -105.049051,
+    "speed": 39.89,
+    "fuel": 99.02,
+    "odometer": 1019.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787098,
+    "eventType": "LOCATION",
+    "lat": 39.818436,
+    "lng": -105.049651,
+    "speed": 53.77,
+    "fuel": 99.01,
+    "odometer": 1019.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787128,
+    "eventType": "LOCATION",
+    "lat": 39.819236,
+    "lng": -105.050251,
+    "speed": 45.76,
+    "fuel": 99.0,
+    "odometer": 1020.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787158,
+    "eventType": "LOCATION",
+    "lat": 39.820036,
+    "lng": -105.050851,
+    "speed": 50.32,
+    "fuel": 98.99,
+    "odometer": 1020.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787188,
+    "eventType": "LOCATION",
+    "lat": 39.820836,
+    "lng": -105.051451,
+    "speed": 39.06,
+    "fuel": 98.98,
+    "odometer": 1020.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787218,
+    "eventType": "LOCATION",
+    "lat": 39.821636,
+    "lng": -105.052051,
+    "speed": 41.69,
+    "fuel": 98.97,
+    "odometer": 1020.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787248,
+    "eventType": "LOCATION",
+    "lat": 39.822436,
+    "lng": -105.052651,
+    "speed": 28.24,
+    "fuel": 98.96,
+    "odometer": 1020.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787278,
+    "eventType": "LOCATION",
+    "lat": 39.823236,
+    "lng": -105.053251,
+    "speed": 42.93,
+    "fuel": 98.95,
+    "odometer": 1021.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787308,
+    "eventType": "LOCATION",
+    "lat": 39.824036,
+    "lng": -105.053851,
+    "speed": 49.9,
+    "fuel": 98.94,
+    "odometer": 1021.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787338,
+    "eventType": "LOCATION",
+    "lat": 39.824836,
+    "lng": -105.054451,
+    "speed": 44.3,
+    "fuel": 98.93,
+    "odometer": 1021.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787368,
+    "eventType": "LOCATION",
+    "lat": 39.825636,
+    "lng": -105.055051,
+    "speed": 31.49,
+    "fuel": 98.92,
+    "odometer": 1021.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787398,
+    "eventType": "LOCATION",
+    "lat": 39.826436,
+    "lng": -105.055651,
+    "speed": 43.43,
+    "fuel": 98.91,
+    "odometer": 1021.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787428,
+    "eventType": "LOCATION",
+    "lat": 39.827236,
+    "lng": -105.056251,
+    "speed": 37.68,
+    "fuel": 98.9,
+    "odometer": 1022.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787458,
+    "eventType": "LOCATION",
+    "lat": 39.828036,
+    "lng": -105.056851,
+    "speed": 29.95,
+    "fuel": 98.89,
+    "odometer": 1022.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787488,
+    "eventType": "LOCATION",
+    "lat": 39.828836,
+    "lng": -105.057451,
+    "speed": 45.4,
+    "fuel": 98.88,
+    "odometer": 1022.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787518,
+    "eventType": "LOCATION",
+    "lat": 39.829636,
+    "lng": -105.058051,
+    "speed": 29.98,
+    "fuel": 98.87,
+    "odometer": 1022.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787548,
+    "eventType": "LOCATION",
+    "lat": 39.830436,
+    "lng": -105.058651,
+    "speed": 25.19,
+    "fuel": 98.86,
+    "odometer": 1022.8
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787578,
+    "eventType": "LOCATION",
+    "lat": 39.831236,
+    "lng": -105.059251,
+    "speed": 37.05,
+    "fuel": 98.85,
+    "odometer": 1023.0
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787608,
+    "eventType": "LOCATION",
+    "lat": 39.832036,
+    "lng": -105.059851,
+    "speed": 30.71,
+    "fuel": 98.84,
+    "odometer": 1023.2
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787638,
+    "eventType": "LOCATION",
+    "lat": 39.832836,
+    "lng": -105.060451,
+    "speed": 43.61,
+    "fuel": 98.83,
+    "odometer": 1023.4
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787668,
+    "eventType": "LOCATION",
+    "lat": 39.833636,
+    "lng": -105.061051,
+    "speed": 47.22,
+    "fuel": 98.82,
+    "odometer": 1023.6
+  },
+  {
+    "tripId": "mountain_route_cancelled",
+    "timestamp": 1762787698,
+    "eventType": "LOCATION",
+    "lat": 39.834436,
+    "lng": -105.061651,
+    "speed": 34.72,
+    "fuel": 98.81,
+    "odometer": 1023.8
+  }
+]
